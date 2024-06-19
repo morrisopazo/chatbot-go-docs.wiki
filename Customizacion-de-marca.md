@@ -14,7 +14,7 @@ ChatBot GO se instala con un conjunto de imágenes predeterminadas que pertenece
 
 Una vez que las imágenes hayan sido personalizadas, deberán subirse a un bucket de AWS S3 específico del cliente, siguiendo estos pasos:
 
-1. **Nombre del Bucket**: El bucket debe llamarse `chatbot-web-custom-{ID_CUENTA}`, donde `{ID_CUENTA}` es el identificador único de su cuenta.
+1. **Nombre del Bucket**: El bucket se llama `chatbot-web-custom-{ID_CUENTA}`, donde `{ID_CUENTA}` es el identificador único de su cuenta.
 2. **Estructura del Bucket**: Los archivos personalizados deben ubicarse en una de las siguientes estructuras dentro del bucket:
    - `chatbot-web-custom-{ID_CUENTA}/`
    - `chatbot-web-custom-{ID_CUENTA}/static/media/`
