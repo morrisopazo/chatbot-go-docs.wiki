@@ -1,8 +1,24 @@
 # Personalización de Imágenes:
 
-### Imágenes por Defecto:
-ChatBot GO se instala con un conjunto de imágenes por defecto que pertenecen a MorrisOpazo.com. Existe un archivo comprimido llamado [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip) que contiene estos archivos para que sirvan de referencia en cuanto a tamaño, nombre, resolución y extensión.
- Si desea cambiar estos archivos por los de su marca, deberá descargar el archivo comprimido, descomprimirlo y reemplazar los originales por los de su marca, siempre respetando el nombre, resolución y extensión.
+### Imágenes por Defecto
 
-### Subida de Imágenes Personalizadas:
- Una vez personalizados los archivos, deben subirse a un bucket de AWS S3 del cliente con el nombre _**chatbot-web-custom-{ID_CUENTA}**_, reemplazando los archivos del bucket por los propios. Estos archivos deben ubicarse en la estructura `chatbot-web-custom-{ID_CUENTA}/` o en `chatbot-web-custom-{ID_CUENTA}/static/media/` según corresponda.
+ChatBot GO se instala con un conjunto de imágenes predeterminadas que pertenecen a [MorrisOpazo.com](MorrisOpazo.com). Estas imágenes están contenidas en un archivo comprimido denominado [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip). Este archivo sirve como referencia para conocer el tamaño, nombre, resolución y extensión de las imágenes.
+
+#### Pasos para Personalizar las Imágenes
+
+1. **Descarga del Archivo**: Descargue el archivo comprimido [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip) desde la fuente proporcionada.
+2. **Descompresión del Archivo**: Descomprima el archivo en su equipo local para acceder a las imágenes de referencia.
+3. **Reemplazo de Imágenes**: Sustituya las imágenes predeterminadas con las de su propia marca, asegurándose de mantener el mismo nombre, resolución y extensión de los archivos originales.
+
+### Subida de Imágenes Personalizadas
+
+Una vez que las imágenes hayan sido personalizadas, deberán subirse a un bucket de AWS S3 específico del cliente, siguiendo estos pasos:
+
+1. **Nombre del Bucket**: El bucket debe llamarse `chatbot-web-custom-{ID_CUENTA}`, donde `{ID_CUENTA}` es el identificador único de su cuenta.
+2. **Estructura del Bucket**: Los archivos personalizados deben ubicarse en una de las siguientes estructuras dentro del bucket:
+   - `chatbot-web-custom-{ID_CUENTA}/`
+   - `chatbot-web-custom-{ID_CUENTA}/static/media/`
+
+### Nota Importante
+
+Es crucial que todos los archivos mantengan el nombre, resolución y extensión originales para asegurar una integración sin problemas con la aplicación ChatBot GO.
