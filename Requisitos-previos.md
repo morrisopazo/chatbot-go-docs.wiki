@@ -6,7 +6,7 @@
 
 
 ### Dominio Disponible
- El cliente debe haber adquirido el dominio donde se alojará la aplicación o contar con un subdominio adecuado, por ejemplo, "chatbot.minegocio.com". En caso de no disponer de uno, se deberá realizar la compra a través del servicio AWS Route 53, lo cual puede hacerse de forma independiente o con nuestra asistencia. Si brindamos asistencia, será necesario disponer con antelación de los datos del comprador, como nombre, apellido, dirección, entre otros, para agilizar el trámite. Además, la cuenta de correo electrónico proporcionada debe pertenecer a alguien que esté participando en este proceso, ya que será necesario responder a un correo electrónico haciendo clic en un enlace.
+ El cliente debe haber adquirido el dominio donde se alojará la aplicación o contar con un subdominio adecuado, por ejemplo, _**chatbot.minegocio.com**_. En caso de no disponer de uno, se deberá realizar la compra a través del servicio AWS Route 53, lo cual puede hacerse de forma independiente o con nuestra asistencia. Si brindamos asistencia, será necesario disponer con antelación de los datos del comprador, tal cual se detalla en la imagen posterior. Además, la cuenta de correo electrónico proporcionada debe pertenecer a alguien que esté participando en este proceso, ya que será necesario responder a un correo electrónico haciendo clic en un enlace.
 
 ![formulario_dominio](https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/74bedf9a-c60e-4ddc-b834-c7180d8b0f99) 
 
