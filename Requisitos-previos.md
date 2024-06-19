@@ -10,6 +10,7 @@
 
 ![formulario_dominio](https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/74bedf9a-c60e-4ddc-b834-c7180d8b0f99) 
 
+Es importante tener en cuenta que Morris Opazo solo gestiona la compra del dominio, agilizando todo el proceso, pero no tiene acceso a los datos de pago de las tarjetas de crédito del cliente, ya que la gestión se realiza en la cuenta AWS del cliente. La compra del dominio no se puede realizar con los créditos de la cuenta de AWS; solo se puede pagar con los medios de pago asociados a la cuenta.
 
 ### Actividad en Cuentas de AWS Nuevas: 
 Para cuentas de AWS nuevas, es un requisito previo generar alguna actividad que demuestre que la cuenta está activa. La opción recomendada es crear una máquina virtual en el servicio AWS EC2 durante un tiempo mínimo que genere un gasto ínfimo en la cuenta destino de Chatbot Go. Sin esta actividad, no es posible comprar dominios ni generar certificados, entre otras cosas. En este sentido tambien podemos proporcionar ayuda si llegara a ser necesario
