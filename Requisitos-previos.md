@@ -1,7 +1,7 @@
 
 
 ### Acceso a la Cuenta del Cliente
- Es indispensable contar con acceso a la cuenta del cliente, ya sea a través de SSO con claves de acceso temporales o mediante un usuario IAM con claves de acceso generadas. Este acceso debe estar garantizado con suficiente antelación al proceso de despliegue. Se sugiere las cuentas faguero@morrisopazo , pfalcon@morrisopazo.com como posibles candidatos, consultar con antelacion al team tecnico a quien se le otorgan las credenciales
+ Es indispensable contar con acceso a la cuenta del cliente, ya sea a través de SSO con claves de acceso temporales o mediante un usuario IAM con claves de acceso generadas. Este acceso debe estar garantizado con suficiente antelación al proceso de despliegue. Se sugiere las cuentas [Fabian Aguero](faguero@morrisopazo) , [Paolo Falcon](pfalcon@morrisopazo.com) como posibles candidatos, consultar con antelacion al team tecnico a quien se le otorgan las credenciales
 
 
 
