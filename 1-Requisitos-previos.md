@@ -2,8 +2,8 @@
 
 Para llevar a cabo el proceso de despliegue de ChatBot GO, es indispensable contar con acceso a la cuenta del cliente. Este acceso puede gestionarse de las siguientes maneras:
 
-1. **SSO con Claves de Acceso Temporales**: Utilizando un sistema de Single Sign-On con claves temporales.
-2. **Usuario IAM con Claves de Acceso Generadas**: Creando un usuario IAM con las credenciales necesarias.
+1. **Cuenta SSO**: Utilizando un sistema de Single Sign-On con claves temporales.
+2. **Usuario IAM con Acceso a Consola**: Creando un usuario IAM con las credenciales necesarias y con acceso a la consola.
 
 Es esencial que este acceso esté garantizado con suficiente antelación al proceso de despliegue. Se recomienda que las cuentas de [Fabian Aguero](faguero@morrisopazo.com) y [Paolo Falcon](pfalcon@morrisopazo.com) sean consideradas para este propósito. Es importante coordinar con el equipo técnico previamente para determinar a quién se otorgarán las credenciales. No es necesario enviar las credenciales por correo electrónico; simplemente deben estar operativas y tener los permisos adecuados. Los ingenieros encargados del despliegue conocerán las credenciales justo antes de iniciar el proceso
 ### Dominio Disponible
