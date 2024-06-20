@@ -22,3 +22,7 @@ Una vez que las imágenes hayan sido personalizadas, deberán subirse a un bucke
 ### Nota Importante
 
 Es crucial que todos los archivos mantengan el nombre, resolución y extensión originales para asegurar una integración sin problemas con la aplicación ChatBot GO.
+
+### Titulo de la aplicación 
+
+### Colores y fonts
