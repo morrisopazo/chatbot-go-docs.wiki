@@ -19,7 +19,7 @@ Una vez que las imágenes hayan sido personalizadas, deberán subirse a un bucke
    - `chatbot-web-custom-{ID_CUENTA}/`
    - `chatbot-web-custom-{ID_CUENTA}/static/media/`
 
-### Nota Importante
+#### Nota Importante
 
 Es crucial que todos los archivos mantengan el nombre, resolución y extensión originales para asegurar una integración sin problemas con la aplicación ChatBot GO.
 
