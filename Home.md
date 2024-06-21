@@ -1,1 +1,1 @@
-Bienvenido a la pagina wiki de documentacion de ChatBotGO!
+Bienvenido a la pagina wiki de documentación de ChatBotGO!
