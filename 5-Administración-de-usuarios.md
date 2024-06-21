@@ -1,14 +1,14 @@
-Guest (Invitado)
+* Guest (Invitado)
 
 No requiere credenciales para interactuar.
 No guarda el historial de las conversaciones.
 El contenido de las respuestas es equivalente al de un usuario registrado.
-Usuario
 
+* Usuario
 Acceso mediante credenciales.
 Conserva el historial de las conversaciones.
 Admin (Administrador)
 
-Usuario con privilegios adicionales.
+* Usuario con privilegios adicionales.
 Capacidad de cargar y borrar archivos que alimentan el modelo de la aplicación.
 Administra los nombres y credenciales de usuarios normales.
