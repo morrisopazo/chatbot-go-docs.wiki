@@ -15,7 +15,7 @@
 - Usuario con privilegios adicionales.
 - Capacidad de cargar y borrar archivos que alimentan el modelo de la aplicación.
 - Administra los nombres y credenciales de usuarios normales.
-Para mas detalle vea el Apartado [Administración de Usuarios](https://github.com/morrisopazo/chatbot-go-docs/wiki/5-Administracion-de-usuarios). 
+Para mas detalle vea el Apartado [Administración de Usuarios](https://github.com/morrisopazo/chatbot-go-docs/wiki/5-Administraci%C3%B3n-de-usuarios).  
 
 ### Modelo y Datos
 - El modelo se alimenta exclusivamente de los documentos proporcionados a través de la interfaz de administrador.
