@@ -12,5 +12,3 @@ Bienvenido a la pagina wiki de documentación de ChatBotGO!
 [5 Administración de usuarios](https://github.com/morrisopazo/chatbot-go-docs/wiki/5-Administraci%C3%B3n-de-usuarios)
 
 [6 Administración de documentos](https://github.com/morrisopazo/chatbot-go-docs/wiki/6-Administraci%C3%B3n-de-documentos)
-
-[Wiki de documentación de ChatBot GO](https://github.com/morrisopazo/chatbot-go-docs/wiki/Wiki-de-documentaci%C3%B3n-de-ChatBot-GO)
