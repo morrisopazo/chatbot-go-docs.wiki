@@ -39,7 +39,7 @@ Para mayor detalle vea [ Administración de documentos](https://github.com/morri
 - La velocidad de respuesta depende de varios factores y actualmente no es posible personalizar la ralentización de las respuestas.
 
 ### Logos y Marca
-- Los logos del cliente deben cumplir con especificaciones en cuanto a nombre de archivos, extensión, calidad, tamaño y resolución, como se detalla en el apartado [Customizacion de Marca](https://github.com/morrisopazo/chatbot-go-docs/wiki/3-Customizacion-de-marca). 
+- Los logos del cliente deben cumplir con especificaciones en cuanto a nombre de archivos, extensión, calidad, tamaño y resolución, como se detalla en el apartado [Customizacion de Marca](https://github.com/morrisopazo/chatbot-go-docs/wiki/4-Customizaci%C3%B3n-de-marca). 
 
 ### Funcionalidades Adicionales
 - El soporte lingüístico está limitado al español. Para soporte en múltiples idiomas, se requiere una versión personalizada de la aplicación.
