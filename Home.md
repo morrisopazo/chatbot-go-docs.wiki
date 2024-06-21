@@ -2,9 +2,6 @@ Bienvenido a la pagina wiki de documentación de ChatBotGO!
 
 [Backlog de versiones ](https://github.com/morrisopazo/chatbot-go-docs/wiki/Backlog)
 
-![Go-Morris-Opazo-2](https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/7c65fb7e-09d2-4ac1-9d2a-4406297f0bf2)
-
-
 [1 Requisitos previos](https://github.com/morrisopazo/chatbot-go-docs/wiki/1-Requisitos-previos)
 
 [2 Firma de Modelos AWS Bedrock](https://github.com/morrisopazo/chatbot-go-docs/wiki/2-Firma-de-Modelos-AWS-Bedrock)
@@ -16,3 +13,6 @@ Bienvenido a la pagina wiki de documentación de ChatBotGO!
 [5 Administración de usuarios](https://github.com/morrisopazo/chatbot-go-docs/wiki/5-Administraci%C3%B3n-de-usuarios)
 
 [6 Administración de documentos](https://github.com/morrisopazo/chatbot-go-docs/wiki/6-Administraci%C3%B3n-de-documentos)
+
+
+![Go-Morris-Opazo-2](https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/7c65fb7e-09d2-4ac1-9d2a-4406297f0bf2)
