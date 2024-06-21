@@ -32,6 +32,8 @@ Para mas detalle vea el Apartado [Administracion de Usuarios](https://github.com
 - El tiempo de procesamiento varía según la cantidad de texto contenido.
 - En teoría, no hay límite de carga de documentos, pero esto impactará en los costos asociados al uso de almacenamiento y CPU en los servicios de AWS.
 - En caso de procesar un documento incorrecto que pudiera generar respuestas no correspondientes, el contenido asociado se elimina junto con el documento.
+Para mayor detalle vea [ Administración de documentos](https://github.com/morrisopazo/chatbot-go-docs/wiki/6-Administraci%C3%B3n-de-documentos). 
+
 
 ### Rendimiento y Personalización
 - La velocidad de respuesta depende de varios factores y actualmente no es posible personalizar la ralentización de las respuestas.
