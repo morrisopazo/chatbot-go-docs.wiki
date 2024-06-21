@@ -1,6 +1,6 @@
 ### Acceso a la Cuenta del Cliente
 
-Para llevar a cabo el proceso de despliegue de ChatBot GO, es indispensable contar con acceso a la cuenta del cliente. Este acceso puede gestionarse de las siguientes maneras:
+Para llevar a cabo el proceso de despliegue de ChatBot Go, es indispensable contar con acceso a la cuenta del cliente. Este acceso puede gestionarse de las siguientes maneras:
 
 1. **Cuenta SSO**: Utilizando un sistema de Single Sign-On con claves temporales.
 2. **Usuario IAM con Acceso a Consola**: Creando un usuario IAM con las credenciales necesarias y con acceso a la consola.
