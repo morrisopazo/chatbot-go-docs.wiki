@@ -1,3 +1,7 @@
+##
+ Cuando se ingresa por primera vez a la app se requiere dar credenciales a los usuarios
+
+
 ## Guest (Invitado):
 
 No requiere credenciales para interactuar.
