@@ -3,4 +3,4 @@
 
 0.5.0   Agosto
 
-  * Integración con truliio
+  * Integración con twilio
