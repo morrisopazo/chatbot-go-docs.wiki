@@ -1,5 +1,7 @@
-Tennancy 
+* Consulta de interacciones ( topicos )
 
-Customizacion del prompt 
+* Customizacion del prompt 
 
-Dashboard 
+* Dashboard de monitoreo de recursos
+
+* Multi Tennancy 
