@@ -1,4 +1,6 @@
-0.4.0   15 julio
+0.4.0   1 julio
+  * Integración con Whastapp
 
+0.5.0   2 Agosto
 
-0.5.0   15 Agosto
+  * Integración con truliio
