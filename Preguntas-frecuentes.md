@@ -5,7 +5,7 @@
 
 Costo por transacción 0.0409424 $ con el modelo Antropic Claude V2, costo por transacción 0.00410528 $ con el modelo Antropic Claude Instant.
 
-* ¿Cual es la diferencia entre Q y Go!?
+* ¿Cual es la diferencia entre AWS Amazon Q y Chatbot GO Go!?
 * Cuantos archivos puede subir?
 * Como se suben los archivos? Como se borran?
 * Cuantas conversaciones puede tener con los 460 de cobro?
