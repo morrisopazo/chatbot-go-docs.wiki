@@ -18,11 +18,13 @@ Capacidad de cargar y borrar archivos que alimentan el modelo de la aplicación.
 Administra los nombres y credenciales de usuarios normales.
 
 # Administracion de usuarios 
-** Para la administración de usuario eliga el menu de los "..." y luego administracion de usuarios. 
+
+### Acceso al menú 
+ Para la administración de usuario eliga el menú de los "..." y luego administración de usuarios. 
 
 ![image](https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/59f184cd-e451-4367-b648-171cca1aa611) 
 
-Y de ahi elegir los datos identification del usuario. Puede elegir el Rol usuario o Admin
+Posteriormente dar de alta un usuario:
 
 ![image](https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/5ddd2557-9f4c-4a4f-bcc5-800829b68951)
 
