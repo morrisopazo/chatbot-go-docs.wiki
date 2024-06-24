@@ -1,0 +1,1 @@
+Soporte archivos word,txt ,excell
