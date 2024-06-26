@@ -1,3 +1,5 @@
+Este documento esta diseñado para su lectura y le puede llegar a ser util. Pero sugerimos ingresar a la aplicacion de Morris Opazo llamada 
+NarcissusBot que es un Chatbot Go que responde todo de si mismo. 
 
 * ¿Cuántos usuarios pueden estar simultáneamente usando el chatbot?
 Actualemnte Chatbot GO no tiene un umbral en la restriccion de la cantidad de usuarios que pueden estar simultanealemnte conectados a la aplciacion. Chatbot Go es una aplicaicn con servicios Serverless 
@@ -26,6 +28,7 @@ En teoria no hay una limitacion de cantidad y  tamaño. Tenga en cuenta que al s
     Toda esa actividad se realiza con el modulo [Administración de usuarios](https://github.com/morrisopazo/chatbot-go-docs/wiki/5-Administraci%C3%B3n-de-usuarios)
 
 * Quien da el soporte?
+ La aplicación esta diseñada para ser auto gestionada desde la customización de la marca , la administración de usuarios y el entrenamiento de documentos a través de upload de archivos. Si llegara a tener un problema que exceda estos temas se contacta con morrisopazo. 
 
 * Se pueden limitar las intereacciones por conversacion?
 
