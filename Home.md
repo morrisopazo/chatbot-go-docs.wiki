@@ -1,6 +1,6 @@
 Bienvenido a la página de la Wiki oficial de documentación de ChatBot GO!  
 
-[Backlog de versiones ](https://github.com/morrisopazo/chatbot-go-docs/wiki/Backlog)
+[Backlog de próximas features](https://github.com/morrisopazo/chatbot-go-docs/wiki/Backlog)
 
 [1 Requisitos previos](https://github.com/morrisopazo/chatbot-go-docs/wiki/1-Requisitos-previos)
 
