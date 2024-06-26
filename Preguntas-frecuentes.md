@@ -12,7 +12,7 @@ En teoria no hay una limitacion de cantidad y  tamaño. Tenga en cuenta que al s
 
 * Como se suben los archivos? Como se borran?
 
-  Toda esa actividad se realiza con el modulo [Administracion de archivos](https://github.com/morrisopazo/chatbot-go-docs/wiki/6-Administraci%C3%B3n-de-documentos)
+    Toda esa actividad se realiza con el modulo [Administración de archivos](https://github.com/morrisopazo/chatbot-go-docs/wiki/6-Administraci%C3%B3n-de-documentos)
   
 * ~~Cuantas conversaciones puede tener con los 460 de cobro?~~
 
@@ -23,7 +23,7 @@ En teoria no hay una limitacion de cantidad y  tamaño. Tenga en cuenta que al s
 
 * Se pueden crear usuarios para conversar con el chatbot? como se crean? Debo pedir la creacion a soporte?
 
-Toda esa actividad se realiza con el modulo [Administracion de usuarios](https://github.com/morrisopazo/chatbot-go-docs/wiki/5-Administraci%C3%B3n-de-usuarios)
+    Toda esa actividad se realiza con el modulo [Administración de usuarios](https://github.com/morrisopazo/chatbot-go-docs/wiki/5-Administraci%C3%B3n-de-usuarios)
 
 * Quien da el soporte?
 
