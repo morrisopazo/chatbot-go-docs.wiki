@@ -63,8 +63,10 @@ ChatbotGo proporciona información certera y rápida sobre distintas leyes y reg
 En el ámbito educativo, ChatbotGo se utiliza en universidades para acceder a la biblioteca electrónica de la institución, tanto por parte del cuerpo docente como del alumnado.
 
 **Beneficios:**
-- Facilita el acceso a recursos educativos.
+- Facilita el acceso a recursos educativos, ya que no es necesario estar físicamente el edificio de la biblioteca de la institución para realizar consultas, en un horario especifico.
 - Mejora la eficiencia en la búsqueda de información académica.
+
+
 
 ### Consultora de SAP
 
