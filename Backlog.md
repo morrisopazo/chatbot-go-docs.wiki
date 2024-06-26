@@ -5,6 +5,5 @@
   * Integración con twilio
 
 0.6.0 No Definido  
-  * Widget de Chatbot Go! para integraciones externas
-
-0.7.0 No Definidio
+  * Widget de Chatbot Go! para integraciones con páginas web externas.
+  * Servicios de API Rest para integraciones adicionales.
