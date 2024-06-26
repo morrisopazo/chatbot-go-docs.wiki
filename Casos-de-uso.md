@@ -8,7 +8,9 @@ En una clínica de estética y belleza, ChatbotGo actúa como un mecanismo de pr
 **Beneficios:**
 - Información detallada sobre los componentes de cada tratamiento.
 - Descripción completa de los procedimientos.
+- Atención full time, sin necesidad de personal que atienda la preventa.
 - Transparencia en los costos.
+ 
 
 **Resultados:**
 Los usuarios se sienten más confiados en la calidad del servicio tras interactuar con el chatbot. Una gran parte de las interacciones resulta en una consulta programada.
