@@ -36,8 +36,3 @@ Para mayor detalle vea [ Administración de documentos](https://github.com/morri
 ### Consideraciones Adicionales
 - La velocidad de respuesta depende de varios factores y actualmente no es posible personalizar la ralentización o aceleración de estas.
 - Los logos del cliente deben cumplir con especificaciones en cuanto a nombre de archivos, extensión, calidad, tamaño y resolución, como se detalla en el apartado [Customización de Marca](https://github.com/morrisopazo/chatbot-go-docs/wiki/4-Customizaci%C3%B3n-de-marca). 
-
-### Funcionalidades Adicionales
-- El soporte lingüístico está limitado al español. Para soporte en múltiples idiomas, se requiere una versión personalizada de la aplicación.
-- Cualquier funcionalidad no contemplada en este documento, como el cambio de posición o tamaño de los componentes de la interfaz, procesamiento de OCR, procesamiento de documentos que sean representaciones de imágenes, acceso a bases de datos y otras fuentes de datos, será considerada un proyecto y contrato aparte de esta aplicación. Estas personalizaciones no están incluidas en este producto.
-- Actualmente, esta es la única interfaz y aplicación disponible. En el futuro, se contempla una solución como widget para integrar en aplicaciones legacy o servicios tipo API Rest, pero actualmente no están disponibles.
