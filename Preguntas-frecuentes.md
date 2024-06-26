@@ -1,5 +1,6 @@
-Este documento esta diseñado para su lectura y le puede llegar a ser util. Pero sugerimos ingresar a la aplicacion de Morris Opazo llamada 
-NarcissusBot que es un Chatbot Go que responde todo de si mismo. 
+Antes de empezar a leer esta pagina sugerimos ingresar a la aplicación de Morris Opazo llamada 
+[NarcissusBot](https://go.morrisopazo-datascience.com/) que es un Chatbot Go que responde todo de si mismo. 
+
 
 * ¿Cuántos usuarios pueden estar simultáneamente usando el chatbot?
 Actualemnte Chatbot GO no tiene un umbral en la restriccion de la cantidad de usuarios que pueden estar simultanealemnte conectados a la aplciacion. Chatbot Go es una aplicaicn con servicios Serverless 
