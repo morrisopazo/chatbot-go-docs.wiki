@@ -1,4 +1,5 @@
-Bienvenido a la página de la Wiki oficial de documentación de ChatBot GO!
+Bienvenido a la página de la Wiki oficial de documentación de ChatBot GO!  
+Utilice el siguiente índice para dirigirse rápidamente a las distintas secciones de esta documentación.
 
 [Backlog de versiones ](https://github.com/morrisopazo/chatbot-go-docs/wiki/Backlog)
 
