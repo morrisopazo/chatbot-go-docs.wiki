@@ -7,3 +7,4 @@ En caso de tener algún problema con la aplicación, se le solicitará una captu
 Cuando envíe un correo electrónico a chatbotgo@morrisopazo.com, además de detallar el problema con la mayor precisión posible, le pedimos que adjunte dicha captura de pantalla.
 
 
+Esta opcion solo esta disponible para el rol Administrador de Chatbot GO.
