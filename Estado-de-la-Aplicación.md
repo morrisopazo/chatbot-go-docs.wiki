@@ -4,6 +4,6 @@ Esta opción es solo con fines informativos, destinada a recabar información so
 
 En caso de tener algún problema con la aplicación, se le solicitará una captura de pantalla de esta opción.
 
-Cuando envíe un correo electrónico a chatbotgo@morrisopazo.com, además de detallar el problema con la mayor precisión posible, le pedimos que adjunte la captura de pantalla de esta opción.
+Cuando envíe un correo electrónico a chatbotgo@morrisopazo.com, además de detallar el problema con la mayor precisión posible, le pedimos que adjunte dicha captura de pantalla.
 
 
