@@ -12,6 +12,9 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot GO!
 
 [6 Administración de documentos](https://github.com/morrisopazo/chatbot-go-docs/wiki/6-Administraci%C3%B3n-de-documentos)
 
+[7 Casos de Uso Implementados](https://github.com/morrisopazo/chatbot-go-docs/wiki/Casos-de-Uso-Implementados)
+
+
 [Backlog de próximas actualizaciones](https://github.com/morrisopazo/chatbot-go-docs/wiki/Backlog)
 
 ![Go-Morris-Opazo-2](https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/7c65fb7e-09d2-4ac1-9d2a-4406297f0bf2)
