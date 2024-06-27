@@ -1,5 +1,6 @@
 0.4.x   Julio  
   * Integración con Whastapp
+  * Soporte de documentos tipo .pdf .docx y .txt
 
 0.5.0   Agosto  
   * Integración con twilio
