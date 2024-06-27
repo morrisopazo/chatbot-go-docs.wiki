@@ -1,6 +1,4 @@
-## Casos de Uso ya Implementados 
-
-### Clínica de Estética y Belleza
+## Clínica de Estética y Belleza
 
 **Descripción:**
 En una clínica de estética y belleza, ChatbotGo actúa como un mecanismo de preventa. Los futuros clientes interactúan con el chatbot a través de una aplicación de mensajería para explorar los tratamientos que ofrece la empresa.
