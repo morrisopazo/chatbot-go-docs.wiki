@@ -3,7 +3,7 @@
 * Dashboard de monitoreo de recursos
 * Multitenancy (gestión de usuarios por grupos independientes)
 * Referencias explícitas de la información, página y nombre de documento.
-* Trending topics - tags 
+* Trending topics - sugerencias de nuevas preguntas a partir de la consultada 
 * Soporte para otros idiomas
 
 ### Sobre las Funcionalidades No Listadas
