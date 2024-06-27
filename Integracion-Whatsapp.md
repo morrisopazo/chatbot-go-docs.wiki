@@ -12,6 +12,6 @@ En esta opción, aparecerán dos formas de integrarse:
 El otro botón, "Cerrar sesión", es para desvincular el número telefónico asociado al bot.
 
 
-
+Esta opción solo esta disponible para el rol Administrador de Chatbot GO
 
 
