@@ -5,24 +5,29 @@
 ChatBot GO se instala con un conjunto de imágenes predeterminadas que pertenecen a [MorrisOpazo.com](MorrisOpazo.com). Estas imágenes están contenidas en un archivo comprimido denominado [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip). Este archivo sirve como referencia para conocer el tamaño, nombre, resolución y extensión de las imágenes.
 
 #### Pasos para Personalizar las Imágenes
+1. **Descarga del Archivo**: Descargue el archivo comprimido [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip) desde la fuente proporcionada, será necesario haber iniciado sesión en una cuenta AWS.
+2. **Descompresión del Archivo**: Descomprima el archivo en su equipo local para acceder a la estructura de referencia, aquí encontrará tanto archivos de imágenes .png como colores de la aplicación en formato .css, vea la siguiente captura:  
+<p align="center">
+  <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/d0fc9923-72f0-4e6c-9edb-1ea102ea29cd" />
+</p>
 
-1. **Descarga del Archivo**: Descargue el archivo comprimido [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip) desde la fuente proporcionada.
-2. **Descompresión del Archivo**: Descomprima el archivo en su equipo local para acceder a las imágenes de referencia.
-3. **Reemplazo de Imágenes**: Sustituya las imágenes predeterminadas con las de su propia marca, asegurándose de mantener el mismo nombre, resolución y extensión de los archivos originales.
+3. **Sustitución de Imágenes**: Sustituya las imágenes predeterminadas con las de su propia marca, asegurándose de mantener el mismo nombre, resolución y extensión de los archivos originales.
+
+4. **Sustitución de Colores**: Dentro de la estructura del archivo descomprimido, diríjase a la ruta **/static/css/colours.css**, aquí reemplace los colores predeterminados por valores hexadecimales. Vea la siguiente captura:  
+<p align="center">
+  <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/1df917b1-2119-4b8f-9822-36e2e4e71b65" />
+</p>
 
 ### Subida de Imágenes Personalizadas
 
-Una vez que las imágenes hayan sido personalizadas, deberán subirse a un bucket de AWS S3 específico del cliente, siguiendo estos pasos:
+Una vez que las imágenes y colores hayan sido personalizadas al gusto, deberán subirse a un bucket de AWS S3 específico del cliente, manteniendo la estructura de archivos y carpetas del zip. Siga estos pasos:
 
-1. **Nombre del Bucket**: El bucket se llama `chatbot-web-custom-{ID_CUENTA}`, donde `{ID_CUENTA}` es el identificador único de su cuenta.
-2. **Estructura del Bucket**: Los archivos personalizados deben ubicarse en una de las siguientes estructuras dentro del bucket:
-   - `chatbot-web-custom-{ID_CUENTA}/`
-   - `chatbot-web-custom-{ID_CUENTA}/static/media/`
+1. Diríjase al bucket nombrado como `chatbot-web-custom-ID_CUENTA`, donde `{ID_CUENTA}` es el identificador único de su cuenta.
+2. Dentro de este bucket vacío arrastre el contenido de su carpeta ´web-media-custom´. Debería mostrarse una pantalla de la siguiente forma:  
+<p align="center">
+  <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/ca8aceea-f054-4ee6-8b37-051e9f39531c" />
+</p>
+3. Finalmente, confirme la acción de subida y corrobore que las imágenes fueron actualizadas satisfactoriamente en la aplicación web.
 
-#### Nota Importante
-
-Es crucial que todos los archivos mantengan el nombre, resolución y extensión originales para asegurar una integración sin problemas con la aplicación ChatBot GO.
-
-### Titulo de la aplicación 
-
-### Colores y fonts
+### Importante
+Es crucial que todos los archivos **mantengan el nombre**, resolución y extensión originales para asegurar una integración sin problemas con la aplicación ChatBot GO!
