@@ -1,5 +1,16 @@
-Dirijase al menu Integracion con Whastapp
+Claro, aquí tienes una versión mejorada del texto:
 
-En eta opcion le va a aparcer 2 formas de integrarse
- *  Activar Modo codigo QR: para ser escaneado por la apliccion movil del telefono celular, tal cual comportamiento de WhatappWEB
- *  Activar Modo Emmparejamiento: para ser escaneado por la apliccion movil del telefono celular, tal cual comportamiento de WhatappWEB
+
+
+Diríjase al menú "Integración con WhatsApp".
+
+En esta opción, aparecerán dos formas de integrarse:
+
+- **Activar Modo Código QR**: Para ser escaneado por la aplicación móvil del teléfono celular, similar al comportamiento de WhatsApp Web.
+- **Activar Modo Emparejamiento**: Para ser escaneado por la aplicación móvil del teléfono celular, similar al comportamiento de WhatsApp Web.
+
+El otro botón, "Cerrar sesión", es para desvincular el número telefónico asociado al bot.
+
+
+
+¿Hay algo más que te gustaría ajustar o añadir?
