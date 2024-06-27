@@ -3,7 +3,7 @@ Antes de empezar a leer esta pagina sugerimos ingresar a la aplicación de Morri
 
 
 * ¿Cuántos usuarios pueden estar simultáneamente usando el chatbot?
-Actualemnte Chatbot GO no tiene un umbral en la restriccion de la cantidad de usuarios que pueden estar simultanealemnte conectados a la aplciacion. Chatbot Go es una aplicaicn con servicios Serverless 
+Actualemnte Chatbot GO no tiene un umbral en la restricción de la cantidad de usuarios que pueden estar simultáneamente conectados a la alcionio. Chatbot Go es una aplicaicn con servicios Serverless 
 
 * ¿El costo del chatbot Go está diseñado para cuántos usuarios? 
 Costo por transacción 0.0409424 $ con el modelo Antropic Claude V2, costo por transacción 0.00410528 $ con el modelo Antropic Claude Instant.
