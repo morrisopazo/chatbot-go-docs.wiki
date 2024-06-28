@@ -8,6 +8,6 @@
   * API Rest  integrar en las aplicaciones web ya existentes
 
 0.6.0 No Definido  
-  * Widget de Chatbot Go! para integraciones con páginas web externas.
+  * 
   * Servicios de API Rest para integraciones adicionales.
 
