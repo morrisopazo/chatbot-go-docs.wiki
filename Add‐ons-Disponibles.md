@@ -1,9 +1,14 @@
-* Consulta de interacciones ( tópicos )
-* Customización del prompt 
-* Dashboard de monitoreo de recursos
+
+* Customización del prompt  (0.5.0)
+
+* Dashboard de monitoreo de recursos (0.5.0)
+
 * Multitenancy (gestión de usuarios por grupos independientes)
+
 * Referencias explícitas de la información, página y nombre de documento.
+
 * Trending topics - sugerencias de nuevas preguntas a partir de la consultada 
+
 * Soporte para otros idiomas
 
 ### Sobre las Funcionalidades No Listadas
