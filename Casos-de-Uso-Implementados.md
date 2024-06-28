@@ -83,3 +83,22 @@ ChatbotGo se usa para acceder a la documentación y manuales técnicos de produc
 **Resultados:**
 El uso del chatbot ha optimizado el acceso a la información y ha mejorado la eficiencia en la consultoría técnica.
 
+
+---
+
+## Shopping Center
+
+**Descripción:**
+ChatbotGo se utiliza para acceder a la información de los locales del shopping center, incluyendo el rubro al que se dedican. Además, proporciona información sobre promociones en diferentes tipos de ventas de artículos y servicios. Esto permite a los clientes obtener información actualizada y relevante de manera rápida y sencilla.
+
+**Beneficios:**
+- Complementa o elimina la necesidad de un punto de información físico en el establecimiento.
+- Atención 24/7, ofreciendo soporte continuo a los usuarios.
+- Proporciona información personalizada según las preferencias y necesidades de los clientes.
+- Facilita la navegación y mejora la experiencia del cliente dentro del shopping center.
+
+**Resultados:**
+El uso de ChatbotGo ha incrementado significativamente la interacción de los usuarios, incluso antes de ingresar al establecimiento. Esto ha resultado en un mayor compromiso y satisfacción del cliente, además de un aumento en las ventas y la fidelización.
+
+
+
