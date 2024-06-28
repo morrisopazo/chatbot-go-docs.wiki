@@ -4,7 +4,7 @@
   * Soporte de documentos tipo .pdf .docx y .txt
 
 
-0.5.0   Agosto  
+0.5   Agosto  
   
   * Widget Componente visual para integrar en las aplicaciones web ya existentes.
   * API Rest  integrar en las aplicaciones web ya existentes.
