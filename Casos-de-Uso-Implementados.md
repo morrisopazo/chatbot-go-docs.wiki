@@ -15,7 +15,7 @@ Los usuarios se sienten más confiados en la calidad del servicio tras interactu
 
 
 ---
-## Empresa de Consultoría
+## Empresa de Consultoría de arte y entretenimiento
 
 **Descripción:**
 ChatbotGo permite a los usuarios interactuar con una biblioteca electrónica donde pueden consultar sobre contratos y cláusulas entre distintas empresas y artistas. También facilita el workflow de validaciones y devoluciones de mercancía entre proveedores de la cadena de suministro.
