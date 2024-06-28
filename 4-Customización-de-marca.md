@@ -19,15 +19,13 @@ ChatBot GO se instala con un conjunto de imágenes predeterminadas que pertenece
 </p>
 
 ### Subida de Imágenes Personalizadas
-
-Una vez que las imágenes y colores hayan sido personalizadas al gusto, deberán subirse a un bucket de AWS S3 específico del cliente, manteniendo la estructura de archivos y carpetas del zip. Siga estos pasos:
+Una vez que las imágenes y colores hayan sido personalizados al gusto, deberán subirse a un bucket de AWS S3 específico del cliente, manteniendo la estructura de archivos y carpetas del zip. Siga estos pasos:
 
 1. Diríjase al bucket nombrado como `chatbot-web-custom-ID_CUENTA`, donde `{ID_CUENTA}` es el identificador único de su cuenta.
-2. Dentro de este bucket vacío arrastre el contenido de su carpeta ´web-media-custom´. Debería mostrarse una pantalla de la siguiente forma:  
-<p align="center">
-  <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/ca8aceea-f054-4ee6-8b37-051e9f39531c" />
-</p>
+2. Dentro de este bucket vacío arrastre el contenido de su carpeta ´web-media-custom´.
 3. Finalmente, confirme la acción de subida y corrobore que las imágenes fueron actualizadas satisfactoriamente en la aplicación web.
 
+![uploading-custom-media](https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/54568bda-40d8-48be-829b-2a304318b82a)
+
 ### Importante
-Es crucial que todos los archivos **mantengan el nombre**, resolución y extensión originales para asegurar una integración sin problemas con la aplicación ChatBot GO!
+Es crucial que todos los archivos **mantengan el nombre** y formato **.png** originales para asegurar una integración sin problemas con la aplicación ChatBot GO!
