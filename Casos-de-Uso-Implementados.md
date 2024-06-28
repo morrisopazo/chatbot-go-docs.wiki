@@ -12,6 +12,8 @@ En una clínica de estética y belleza, ChatbotGo actúa como un mecanismo de pr
 
 **Resultados:**
 Los usuarios se sienten más confiados en la calidad del servicio tras interactuar con el chatbot. Una gran parte de las interacciones resulta en una consulta programada.
+
+
 ---
 ## Empresa de Consultoría
 
@@ -23,9 +25,10 @@ ChatbotGo permite a los usuarios interactuar con una biblioteca electrónica don
 - Mejora significativa en la eficiencia operativa.
 
 **Resultados:**
-Datos de la empresa ABC muestran que la automatización de estas consultas a través del chatbot reduce el tiempo de respuesta drásticamente, mejorando significativamente la eficiencia operativa.
+Datos de la empresa muestran que la automatización de estas consultas a través del chatbot reduce el tiempo de respuesta drásticamente, mejorando significativamente la eficiencia operativa.
+
 ---
-## Empresa de Consultoría de Estrategia y Planeamiento (Seed Estrategia)
+## Empresa de Consultoría de Estrategia y Planeamiento
 
 **Descripción:**
 ChatbotGo asiste a los clientes en la navegación por sus recursos estratégicos y de planificación. Responde preguntas y proporciona recomendaciones basadas en datos históricos y tendencias actuales del mercado.
@@ -36,8 +39,9 @@ ChatbotGo asiste a los clientes en la navegación por sus recursos estratégicos
 
 **Resultados:**
 Un análisis interno revela que gran parte de los clientes utilizan el chatbot para obtener asesoría preliminar antes de agendar una consulta con un consultor humano.
+
 ---
-## Supermercado Mayorista y Minorista (CasaMarket)
+## Supermercado Mayorista y Minorista 
 
 **Descripción:**
 Como bot consultor de preventa, ChatbotGo ayuda a los clientes a encontrar productos, comparar precios y entender promociones actuales. Además, sugiere productos basados en compras anteriores y preferencias del cliente.
@@ -59,7 +63,7 @@ ChatbotGo proporciona información certera y rápida sobre distintas leyes y reg
 ## Educación
 
 **Descripción:**
-En el ámbito educativo, ChatbotGo se utiliza en universidades para acceder a la biblioteca electrónica de la institución, tanto por parte del cuerpo docente como del alumnado.
+En el ámbito educativo, ChatbotGo se utiliza en universidades para acceder a la biblioteca electrónica de la institución, tanto por parte del cuerpo docente como del alumnado.  
 
 **Beneficios:**
 - Facilita el acceso a recursos educativos, ya que no es necesario estar físicamente el edificio de la biblioteca de la institución para realizar consultas, en un horario especifico.
