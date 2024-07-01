@@ -3,6 +3,8 @@
 
 * Dashboard de monitoreo de recursos (0.5.0)
 
+* Usuario Guest activar/desactivar (0.5.0)
+
 * Multitenancy (gestión de usuarios por grupos independientes)
 
 * Referencias explícitas de la información, página y nombre de documento.
