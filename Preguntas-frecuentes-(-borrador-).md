@@ -1,4 +1,4 @@
-Para complementar la información contenida en esta página sugerimos ingresar al asistente oficial de Chatbot Go!, [LuminBot](https://go.morrisopazo-datascience.com/). Este asistente será capaz de responder sobre las dudas de Chatbot Go! de igual forma como lo haría una instancia personalizada de nuestro producto.
+Para complementar la información contenida en esta página sugerimos ingresar al asistente oficial de Chatbot Go!, [Lumin Bot](https://go.morrisopazo-datascience.com/). Este asistente será capaz de responder sobre las dudas de Chatbot Go! de igual forma como lo haría una instancia personalizada de nuestro producto.
 
 
 * ¿Cuántos usuarios pueden estar simultáneamente usando el chatbot?
