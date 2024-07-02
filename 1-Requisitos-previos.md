@@ -1,5 +1,10 @@
-### Acceso a la Cuenta del Cliente
+## Disponibilidad de Recursos AWS
+Asegúrese de que hay disponibilidad suficiente de los recursos necesarios en la región donde se va a desplegar ChatBot Go! Esto incluye:
+- Disponibilidad de *VPCs*
+- Disponibilidad de *EIPs addresses*
+- Disponibilidad de *buckets S3*
 
+## Acceso a la Cuenta del Cliente
 Para llevar a cabo el proceso de despliegue de ChatBot Go, es indispensable contar con acceso a la cuenta del cliente. Este acceso puede gestionarse de las siguientes maneras:
 
 1. **Cuenta SSO (recomendado)**: Utilizando un sistema de Single Sign-On con acceso desde el AWS Portal asociado a una cuenta.
@@ -19,7 +24,7 @@ Este proceso puede realizarse de manera independiente o con nuestra asistencia, 
 > - Morris & Opazo se encarga únicamente de gestionar la compra del dominio, facilitando el proceso. Sin embargo, no contaremos con acceso a los datos de pago del cliente.
 > - La compra de dominio desde Route 53 no se puede efectuar con créditos de la cuenta de AWS, solo se aceptan los medios de pago asociados a la cuenta.
 
-### Actividad en Cuentas de AWS Nuevas
+## Actividad en Cuentas de AWS Nuevas
 
 Para cuentas de AWS nuevas, es necesario generar alguna actividad que demuestre que la cuenta está activa antes de proceder con la compra de dominios. Para esto, será necesario mantener activa una instancia **t2.small** el suficiente tiempo para generar un gasto mínimo en la cuenta (apróx. 15 min). Si se requiere asistencia para este proceso, nuestro equipo está disponible para ayudar. 
 
