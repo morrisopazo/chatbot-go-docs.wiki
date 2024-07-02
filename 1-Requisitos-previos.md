@@ -15,10 +15,9 @@ Este proceso puede realizarse de manera independiente o con nuestra asistencia, 
   <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/74bedf9a-c60e-4ddc-b834-c7180d8b0f99" />
 </p>
 
-### Importante
-
-- Morris & Opazo se encarga únicamente de gestionar la compra del dominio, facilitando el proceso. Sin embargo, no contaremos con acceso a los datos de pago del cliente.
-- La compra de dominio desde Route 53 no se puede efectuar con créditos de la cuenta de AWS, solo se aceptan los medios de pago asociados a la cuenta.
+> ### Importante
+> - Morris & Opazo se encarga únicamente de gestionar la compra del dominio, facilitando el proceso. Sin embargo, no contaremos con acceso a los datos de pago del cliente.
+> - La compra de dominio desde Route 53 no se puede efectuar con créditos de la cuenta de AWS, solo se aceptan los medios de pago asociados a la cuenta.
 
 ### Actividad en Cuentas de AWS Nuevas
 
