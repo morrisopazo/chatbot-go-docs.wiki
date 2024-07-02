@@ -1,3 +1,6 @@
+> Nota: Cuando se ingresa por primera vez a la app se requiere dar credenciales a los usuarios, esta es provista en el momento de la instalación
+
+# Administración de usuarios 
 ## Tipos de Usuario
 
 **Guest (Invitado)**
@@ -12,19 +15,14 @@
 **Admin (Administrador)**
 - Capacidad de cargar y borrar archivos que alimentan el modelo de la aplicación.
 - Administración de credenciales de otros usuarios.
-- Capacidad de configuración del módulo de WhatsApp.  
+- Capacidad de configuración del módulo de WhatsApp.
 
-> Nota: Cuando se ingresa por primera vez a la app se requiere dar credenciales a los usuarios, esta es provista en el momento de la instalación
-
-# Administración de usuarios 
-
-### Acceso al menú 
-Para la administración de usuario elija el menú de los "..." y luego administración de usuarios. 
+## Creación de un nuevo usuario
+1. Diríjase a la parte inferior y abra el menú presionando en el botón "..."
 <p align="center">
   <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/bfacf7b9-fabd-40c8-8edb-950216926382" />
 </p>
-
-Posteriormente dar de alta un usuario:
-
-![image](https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/5ddd2557-9f4c-4a4f-bcc5-800829b68951)
-
+2. Seleccione la opción "Creación de Usuario" e ingrese los datos que se solicitan.
+<p align="center">
+  <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/e8cc34ed-8396-45c8-8cc0-84acde244401" />
+</p>
