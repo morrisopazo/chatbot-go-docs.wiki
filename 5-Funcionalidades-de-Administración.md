@@ -26,7 +26,7 @@
 1. Diríjase a la parte inferior y abra el menú presionando en el botón "..."
 2. Seleccione la opción "Creación de Usuario" e ingrese los datos que se solicitan.  
 
-> La primera vez que el nuevo usuario inicie sesión con las credenciales asignadas, se le solicitará cambiar esta contraseña antes de poder hacer uso de la aplicación
+> **Nota.** La primera vez que el nuevo usuario inicie sesión con las credenciales asignadas, se le solicitará cambiar esta contraseña antes de poder hacer uso de la aplicación
 
 <p align="center">
   <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/e8cc34ed-8396-45c8-8cc0-84acde244401" />
@@ -34,4 +34,16 @@
 
 # 2 Menú de WhatsApp
 # 3 Menú de Servicio
+Esta opción es solo con fines informativos, destinada a recabar información sobre el estado de la aplicación, sus componentes y sus servicios.
+
+<p align="center">
+  <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/73a23ddf-b2c3-483f-bcb3-41dec1ebff05" />
+</p>
+
+En caso de tener algún problema con la aplicación, se le solicitará una captura de pantalla de esta opción.
+
+Cuando envíe un correo electrónico a chatbotgo@morrisopazo.com, además de detallar el problema con la mayor precisión posible, le pedimos que adjunte dicha captura de pantalla.
+
+> **Nota.** Esta opción solo esta disponible para el rol Administrador de ChatBot Go!
+
 # 4 Administración de Archivos 
