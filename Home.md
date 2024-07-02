@@ -4,18 +4,15 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot GO!
 
 [2 Firma de Modelos AWS Bedrock](https://github.com/morrisopazo/chatbot-go-docs/wiki/2-Firma-de-Modelos-AWS-Bedrock)
 
-[3 Primer encuentro con ChatBot GO](https://github.com/morrisopazo/chatbot-go-docs/wiki/3-Primer-encuentro-con-ChatBot-GO)
+[3 Primer encuentro con ChatBot Go!](https://github.com/morrisopazo/chatbot-go-docs/wiki/3-Primer-encuentro-con-ChatBot-Go!)
 
-[4 Customización de marca](https://github.com/morrisopazo/chatbot-go-docs/wiki/4-Customizaci%C3%B3n-de-marca)
+[4 Personalización de Marca](https://github.com/morrisopazo/chatbot-go-docs/wiki/4-Personalizaci%C3%B3n-de-Marca)
 
-[5 Administración de usuarios](https://github.com/morrisopazo/chatbot-go-docs/wiki/5-Administraci%C3%B3n-de-usuarios)
+[5 Funcionalidades de Administración](https://github.com/morrisopazo/chatbot-go-docs/wiki/5-Funcionalidades-de-Administraci%C3%B3n)
 
-[6 Administración de documentos](https://github.com/morrisopazo/chatbot-go-docs/wiki/6-Administraci%C3%B3n-de-documentos)
+[6 Casos de Uso Implementados](https://github.com/morrisopazo/chatbot-go-docs/wiki/6-Casos-de-Uso-Implementados)
 
-[7 Casos de Uso Implementados](https://github.com/morrisopazo/chatbot-go-docs/wiki/Casos-de-Uso-Implementados)
-
-
-
+[Add‐ons Disponibles](https://github.com/morrisopazo/chatbot-go-docs/wiki/Add%E2%80%90ons-Disponibles)
 
 ---
 
