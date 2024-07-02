@@ -1,5 +1,6 @@
 Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!  
----
+
+# Índice
 [1 Requisitos previos](https://github.com/morrisopazo/chatbot-go-docs/wiki/1-Requisitos-previos)
 
 [2 Firma de Modelos AWS Bedrock](https://github.com/morrisopazo/chatbot-go-docs/wiki/2-Firma-de-Modelos-AWS-Bedrock)
@@ -14,7 +15,9 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 
 [Add‐ons Disponibles](https://github.com/morrisopazo/chatbot-go-docs/wiki/Add%E2%80%90ons-Disponibles)
 
----
+# Asistente Lumin Bot
+Diríjase a [Lumin Bot](https://go.morrisopazo-datascience.com/) para interactuar con un asistente personalizado de Chatbot Go! que podrá dar respuesta a muchas de las dudas sobre este producto.
+
 
 ![Go-Morris-Opazo-2](https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/7c65fb7e-09d2-4ac1-9d2a-4406297f0bf2)
 
