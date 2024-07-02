@@ -33,6 +33,17 @@
 </p>
 
 # 2 Menú de WhatsApp
+Diríjase al menú "Integración con WhatsApp".
+En esta opción, aparecerán dos formas de integrarse:
+
+Screenshot_20240627_114252
+
+    Activar Modo Código QR: Para ser escaneado por la aplicación móvil del teléfono celular, similar al comportamiento de WhatsApp Web.
+    Activar Modo Emparejamiento: Para ser escaneado por la aplicación móvil del teléfono celular, similar al comportamiento de WhatsApp Web.
+
+El otro botón, "Cerrar sesión", es para desvincular el número telefónico asociado al bot.
+
+
 # 3 Menú de Servicio
 Esta opción es solo con fines informativos, destinada a recabar información sobre el estado de la aplicación, sus componentes y sus servicios.
 
@@ -43,7 +54,5 @@ Esta opción es solo con fines informativos, destinada a recabar información so
 En caso de tener algún problema con la aplicación, se le solicitará una captura de pantalla de esta opción.
 
 Cuando envíe un correo electrónico a chatbotgo@morrisopazo.com, además de detallar el problema con la mayor precisión posible, le pedimos que adjunte dicha captura de pantalla.
-
-> **Nota.** Esta opción solo esta disponible para el rol Administrador de ChatBot Go!
 
 # 4 Administración de Archivos 
