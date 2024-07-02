@@ -25,7 +25,7 @@ Una vez que las imágenes y colores hayan sido personalizados al gusto, deberán
 2. Dentro de este bucket vacío arrastre el contenido de su carpeta ´web-media-custom´.
 3. Finalmente, confirme la acción de subida y corrobore que las imágenes fueron actualizadas satisfactoriamente en la aplicación web.
 
-![uploading-custom-media](https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/54568bda-40d8-48be-829b-2a304318b82a)
+> ### Importante
+> Es crucial que todos los archivos **mantengan el nombre** y formato **.png** originales para asegurar una integración sin problemas con la aplicación ChatBot GO!
 
-### Importante
-Es crucial que todos los archivos **mantengan el nombre** y formato **.png** originales para asegurar una integración sin problemas con la aplicación ChatBot GO!
+![uploading-custom-media](https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/54568bda-40d8-48be-829b-2a304318b82a)
