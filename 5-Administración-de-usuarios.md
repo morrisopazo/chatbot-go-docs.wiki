@@ -20,9 +20,9 @@
 
 ### Acceso al menú 
 Para la administración de usuario elija el menú de los "..." y luego administración de usuarios. 
-
-![image](https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/bfacf7b9-fabd-40c8-8edb-950216926382)
-
+<p align="center">
+  <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/bfacf7b9-fabd-40c8-8edb-950216926382" />
+</p>
 
 Posteriormente dar de alta un usuario:
 
