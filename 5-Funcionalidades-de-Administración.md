@@ -1,5 +1,3 @@
-> Nota: Cuando se ingresa por primera vez a la app se requiere dar credenciales a los usuarios, esta es provista en el momento de la instalación
-
 # Administración de usuarios 
 ## Tipos de Usuario
 
@@ -22,7 +20,10 @@
 <p align="center">
   <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/bfacf7b9-fabd-40c8-8edb-950216926382" />
 </p>
-2. Seleccione la opción "Creación de Usuario" e ingrese los datos que se solicitan.
+2. Seleccione la opción "Creación de Usuario" e ingrese los datos que se solicitan.  
+
+> La primera vez que el nuevo usuario inicie sesión con las credenciales asignadas, se le solicitará cambiar esta contraseña antes de poder hacer uso de la aplicación
+
 <p align="center">
   <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/e8cc34ed-8396-45c8-8cc0-84acde244401" />
 </p>
