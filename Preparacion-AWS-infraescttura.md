@@ -1,6 +1,6 @@
 # Requisitos Previos para la Instalación de ChatBot GO en Infraestructura AWS
 
-Para la instalación de ChatBot GO, es necesario completar los siguientes pasos previos:
+Para la instalación de ChatBot Go!, es necesario completar los siguientes pasos previos:
 
 ## Verificación de Recursos Disponibles
 1. **Disponibilidad de Recursos AWS**: Asegúrese de que hay disponibilidad de los recursos necesarios en la región donde se va a desplegar ChatBot GO. Esto incluye instancias de VPS, interfaces de red elásticas, entre otros.
