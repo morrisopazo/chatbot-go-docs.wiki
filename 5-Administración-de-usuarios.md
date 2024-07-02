@@ -19,9 +19,10 @@
 # Administración de usuarios 
 
 ### Acceso al menú 
- Para la administración de usuario elija el menú de los "..." y luego administración de usuarios. 
+Para la administración de usuario elija el menú de los "..." y luego administración de usuarios. 
 
-![image](https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/59f184cd-e451-4367-b648-171cca1aa611) 
+![image](https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/bfacf7b9-fabd-40c8-8edb-950216926382)
+
 
 Posteriormente dar de alta un usuario:
 
