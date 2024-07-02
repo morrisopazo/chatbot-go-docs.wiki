@@ -13,7 +13,6 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 
 [6 Casos de Uso Implementados](https://github.com/morrisopazo/chatbot-go-docs/wiki/6-Casos-de-Uso-Implementados)
 
-[Add‐ons Disponibles](https://github.com/morrisopazo/chatbot-go-docs/wiki/Add%E2%80%90ons-Disponibles)
 
 # Asistente Lumin Bot
 Diríjase a [Lumin Bot](https://go.morrisopazo-datascience.com/) para interactuar con un asistente personalizado de Chatbot Go! que podrá dar respuesta a muchas de las dudas sobre este producto.
