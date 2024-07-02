@@ -56,12 +56,14 @@ Cuando envíe un correo electrónico a chatbotgo@morrisopazo.com, además de det
 # 4 Administración de Archivos
 1. Diríjase al menú presionando el botón **"..."** en la parte inferior y seleccione la opción **"Administración de Archivos"**
 2. Verá una ventana en la que se muestran las colecciones de archivos como carpetas, ingrese en una de estas.
+
 <p align="center">
   <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/53320265/817d07ba-6946-40c1-b143-196840f1b89c" />
 </p>
+
 3. Se listarán los archivos incluidos en determinada colección, tendrá la opción de visualizarlos como lista o íconos.
-4. Presione el botón **"Seleccionar Archivos"** y elija algún documento desde su computadora
-5. Finalmente, presione el botón **"Subir Archivos"**  
+4. Presione el botón **"Seleccionar Archivos"** y elija algún documento desde su computadora.  
+5. Finalmente, presione el botón **"Subir Archivos"**.  
 
 > **Nota.** El tiempo de procesamiento de cada documento dependerá del tamaño de este. Espere unos segundos antes de poder recargar la página y visualizar su documento completamente cargado.
 
