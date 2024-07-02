@@ -1,10 +1,8 @@
-# Personalización de Imágenes:
+## Imágenes por Defecto
 
-### Imágenes por Defecto
+ChatBot Go! se instala con un conjunto de imágenes predeterminadas que pertenecen a [MorrisOpazo.com](MorrisOpazo.com). Estas imágenes están contenidas en un archivo comprimido denominado [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip). Este archivo sirve como referencia para conocer el tamaño, nombre, resolución y extensión de las imágenes.
 
-ChatBot GO se instala con un conjunto de imágenes predeterminadas que pertenecen a [MorrisOpazo.com](MorrisOpazo.com). Estas imágenes están contenidas en un archivo comprimido denominado [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip). Este archivo sirve como referencia para conocer el tamaño, nombre, resolución y extensión de las imágenes.
-
-#### Pasos para Personalizar las Imágenes
+## Pasos para Personalizar Imágenes y Colores
 1. **Descarga del Archivo**: Descargue el archivo comprimido [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip) desde la fuente proporcionada, será necesario haber iniciado sesión en una cuenta AWS.
 2. **Descompresión del Archivo**: Descomprima el archivo en su equipo local para acceder a la estructura de referencia, aquí encontrará tanto archivos de imágenes .png como colores de la aplicación en formato .css, vea la siguiente captura:  
 <p align="center">
@@ -41,7 +39,7 @@ ChatBot GO se instala con un conjunto de imágenes predeterminadas que pertenece
 }
 ```
 
-### Subida de Imágenes Personalizadas
+## Publicación de Marca Personalizada
 Una vez que las imágenes y colores hayan sido personalizados al gusto, deberán subirse a un bucket de AWS S3 específico del cliente, manteniendo la estructura de archivos y carpetas del zip. Siga estos pasos:
 
 1. Diríjase al bucket nombrado como `chatbot-web-custom-ID_CUENTA`, donde `{ID_CUENTA}` es el identificador único de su cuenta.
