@@ -18,6 +18,7 @@ Asegúrese de que hay disponibilidad suficiente de los recursos necesarios en la
 2. **Route 53 Hosted Zone**: aquí se gestionará el dominio o subdominio especificado para que Chatbot Go! opere. Una *hosted zone* será creada automáticamente si realizó la compra de dominio desde AWS.
 3. **Certificado SSL**: para que el dominio que redirija a la solución de Chatbot Go! pueda funcionar correctamente, será necesaria la creación y aprobación de un certificado SSL.
 
+## Firma de MOdelos Bedrock
 
 ## Actividad en Cuentas de AWS Nuevas
 Para cuentas de AWS nuevas, es necesario generar alguna actividad que demuestre que la cuenta está activa antes de proceder con la compra de dominios. Para esto, será necesario mantener activa una instancia **t2.small** el suficiente tiempo para generar un gasto mínimo en la cuenta (apróx. 15 min). Si se requiere asistencia para este proceso, nuestro equipo está disponible para ayudar. 
