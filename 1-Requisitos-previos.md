@@ -11,8 +11,9 @@ Es esencial que este acceso esté garantizado con suficiente antelación al proc
 Es requisito que el dominio/subdominio donde se alojará la web app de Chatbot Go! sea gestionado desde la consola AWS. Para esto es necesario que el cliente cuente con dominios ya adquiridos en la consola, o por lo contrario, compre uno nuevo exclusivamente para esta solución desde el servicio [AWS Route 53](https://us-east-1.console.aws.amazon.com/route53/v2/home?region=us-east-1#Home).  
 
 Este proceso puede realizarse de manera independiente o con nuestra asistencia, en caso de requerir nuestra ayuda, se necesitarán los datos del comprador con antelación, según se muestra en la imagen adjunta. Además, la dirección de correo electrónico proporcionada debe pertenecer a una persona involucrada en el proceso, ya que será necesario confirmar la compra del dominio mediante un correo electrónico que incluirá un enlace de verificación.
-
-![formulario_dominio](https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/74bedf9a-c60e-4ddc-b834-c7180d8b0f99) 
+<p align="center">
+  <img src="https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/74bedf9a-c60e-4ddc-b834-c7180d8b0f99" />
+</p>
 
 ### Importante
 
