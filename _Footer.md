@@ -1,1 +1,1 @@
-ChatBot GO - Docs by [ChatbotGo  Team](chatbotgo@morrisopazo.com)
+ChatBot Go! - Docs by [ChatBot Go!  Team](chatbotgo@morrisopazo.com)
