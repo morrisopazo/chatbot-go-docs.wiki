@@ -1,14 +1,14 @@
 Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!  
 
 # Índice
-## Antes del Despliegue
+### Antes del Despliegue
 [1. Adquisición de Dominio](https://github.com/morrisopazo/chatbot-go-docs/wiki/1.-Adquisici%C3%B3n-de-Dominio)
 
 [2. Preparación del Ambiente](https://github.com/morrisopazo/chatbot-go-docs/wiki/2.-Preparaci%C3%B3n-del-Ambiente)
 
 [3. Firma de Modelos AWS Bedrock](https://github.com/morrisopazo/chatbot-go-docs/wiki/3.-Firma-de-Modelos-AWS-Bedrock)
 
-## Después del Despliegue
+### Después del Despliegue
 [4. Primer encuentro con ChatBot Go!](https://github.com/morrisopazo/chatbot-go-docs/wiki/4.-Primer-encuentro-con-ChatBot-Go!)
 
 [5. Personalización de Marca](https://github.com/morrisopazo/chatbot-go-docs/wiki/5.-Personalizaci%C3%B3n-de-Marca)
