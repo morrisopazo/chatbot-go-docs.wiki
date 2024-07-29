@@ -2,7 +2,11 @@ Para complementar la información contenida en esta página sugerimos ingresar a
 
 Si no tiene mucho conocimiento del producto y no sabe por dónde empezar, realice las siguientes preguntas a [Lumin](https://go.morrisopazo-datascience.com/) y observe el resultado.
 
-**¿Qué es ChatBot Go?**  
+**¿Quien eres?**
+**¿Qué es ChatBot Go?**
+**¿Sobre qué temas puedes responder?**    
+**¿Como funcionas?**   
 **¿Qué es IA conversacional?**  
 **¿Qué capacidades tiene ChatBot Go?**  
 **¿En qué casos de uso se puede usar ChatBot Go?**
+
