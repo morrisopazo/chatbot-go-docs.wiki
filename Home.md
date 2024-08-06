@@ -15,7 +15,7 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 
 [6. Alcance y Limitaciones de ChatBot Go!](https://github.com/morrisopazo/chatbot-go-docs/wiki/6.-Alcance-y-Limitaciones-de-Chatbot-Go!)
 
-[7. Inclusión de link de ChatBot Go! en en otras páginas.](https://github.com/morrisopazo/chatbot-go-docs/wiki/7.-Incluir-Bot--en-paginas-de-la-empresa)
+[7. Inclusión de link de ChatBot Go! en otras páginas.](https://github.com/morrisopazo/chatbot-go-docs/wiki/7.-Incluir-Bot--en-paginas-de-la-empresa)
 
 [8. Casos de Uso Implementados](https://github.com/morrisopazo/chatbot-go-docs/wiki/7.-Casos-de-Uso-Implementados)
 
