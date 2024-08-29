@@ -22,7 +22,6 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 # Asistente Lumin Bot
 Puede interactuar con nuestro asistente personalizado [Lumin](https://go.morrisopazo-datascience.com/), el cual es capaz de responder sobre cualquier consulta que tenga de nuestro producto ChatBot Go!
 
-
-![Go-Morris-Opazo-2](https://github.com/morrisopazo/chatbot-go-docs/assets/8976036/7c65fb7e-09d2-4ac1-9d2a-4406297f0bf2)
+![Go-Morris-Opazo-2](https://github.com/user-attachments/assets/ca93e4f1-3bbb-4b55-91b4-47bb95970eb5)
 
 
