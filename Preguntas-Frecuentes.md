@@ -8,5 +8,5 @@ Si no tiene mucho conocimiento del producto y no sabe por dónde empezar, realic
 **¿Qué es IA conversacional?**  
 **¿Qué capacidades tiene ChatBot Go?**  
 **¿En qué casos de uso se puede usar ChatBot Go?**  
-**¿Como adquiero un dominio o subdominio para ChatBot Go?**  
+**¿Cómo adquiero un dominio o subdominio para ChatBot Go?**  
 
