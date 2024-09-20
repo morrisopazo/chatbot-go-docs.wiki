@@ -9,3 +9,5 @@
 
 
 [¿Qué es la clasificación de textos.pdf](https://github.com/user-attachments/files/16103422/Que.es.la.clasificacion.de.textos.pdf)
+
+[Plantilla - Migración a Nuevas Versiones.docx](https://github.com/user-attachments/files/17076678/Plantilla.-.Correo.Migracion.a.0.4.x.docx)
