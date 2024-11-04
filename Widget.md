@@ -1,6 +1,4 @@
-ChatBot Widget component 
-
-# Wiki del ChatBot GO!
+# Wiki del ChatBot Widget component 
 
 ## Introducción
 **ChatBot GO! widget component** es un widget personalizable diseñado para integrarse fácilmente en sistemas web y mejorar la experiencia de usuario. Este componente permite a los desarrolladores y usuarios finales interactuar con funcionalidades de chatbot de manera eficiente y adaptable a distintas necesidades.
