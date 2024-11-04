@@ -28,7 +28,7 @@
    ```bash
    npm run build
    ```
-4. Copia los archivos JavaScript y CSS generados en la carpeta `dist` dentro de `component` a tu proyecto web.
+4. Copia los archivos JavaScript generados, que se encuentra en la carpeta `component/dist` a su proyecto web.
 
 ## Instrucciones de Uso
 ### Integración en tu Proyecto
@@ -39,7 +39,7 @@
 Inserta el siguiente código en tu página HTML:
 
 ```html
-<script src="../component/dist/chat-bot.js"></script>
+<script src="ruta/a/chat-bot.js"></script>
 <chat-bot
     name="Asistente Virtual"
     img="bot-logo.png"
