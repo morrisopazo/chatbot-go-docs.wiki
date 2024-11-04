@@ -65,7 +65,25 @@ El archivo `config.json` permite definir ciertos parámetros por defecto:
     "CHATBOT_WELCOME_MESSAGE_TIME": 5000
 }
 ```
+### Documentación de los Atributos
 
+A continuación, se describe el significado de cada atributo que se puede utilizar en el componente:
+
+**name**: Define el nombre que se mostrará en el encabezado del chatbot.
+
+**img**: URL de la imagen del logo del chatbot.
+
+**welcome-message**: Texto del mensaje de bienvenida que se mostrará al iniciar el chatbot.
+
+**welcome-message-time**: Tiempo en milisegundos durante el cual se mostrará el mensaje de bienvenida.
+
+**initial-bottom**: Posición desde la parte inferior de la pantalla donde se ubicará el chatbot.
+
+**initial-right**: Posición desde la parte derecha de la pantalla donde se ubicará el chatbot.
+
+**draggable**: Permite al usuario mover el chatbot por la pantalla si está activado. _(POR REVISAR)_
+
+**collapsible**: Habilita la opción de colapsar y expandir el chatbot.
 ## Personalización Avanzada
 Puedes cambiar el diseño del widget editando el archivo `ChatBot.css` según tus necesidades. Para una personalización de la lógica, modifica el archivo `ChatBot.js` y añade nuevas funcionalidades o ajustes a la clase principal.
 
