@@ -65,3 +65,6 @@ chat-bot {
 ### Aplicación de Estilos
 
 Defina estas variables en el CSS de su proyecto para adaptar la apariencia del widget **ChatBot GO!**. El navegador aplicará estos valores sobre los estilos predeterminados, permitiendo una personalización visual completa sin modificar el código base del componente.
+
+# Referencias
+Lit Documentation. (n.d.). Using custom CSS properties in components. Recuperado de https://lit.dev/docs/components/styles/#customprops
