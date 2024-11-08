@@ -85,7 +85,9 @@ A continuación, se describe el significado de cada atributo que se puede utiliz
 
 **collapsible**: Habilita la opción de colapsar y expandir el chatbot.
 ## Personalización Avanzada
-Puedes cambiar el diseño del widget editando el archivo `ChatBot.css` según tus necesidades. Para una personalización de la lógica, modifica el archivo `ChatBot.js` y añade nuevas funcionalidades o ajustes a la clase principal.
+[Personalización del CSS](https://github.com/morrisopazo/chatbot-go-docs/wiki/Personalizaci%C3%B3n-del-CSS): Puedes cambiar el diseño del widget editando el archivo `ChatBot.css` según sus necesidades.
+
+**POR REVISAR**: Para una personalización de la lógica, modifica el archivo `ChatBot.js` y añade nuevas funcionalidades o ajustes a la clase principal.
 
 ## Solución de Problemas
 1. **El mensaje de bienvenida desaparece pero el widget se desplaza**: Verifica que las propiedades de estilo en `ChatBot.css` estén configuradas correctamente.
