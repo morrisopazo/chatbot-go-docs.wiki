@@ -1,232 +1,67 @@
-# Documentación del CSS de ChatBot GO!
-## Personalización de Estilos
-El widget ChatBot GO! viene con un archivo CSS predeterminado que define la apariencia básica del componente. Los usuarios pueden personalizar los estilos agregando sus propias reglas CSS en sus proyectos, que se aplicarán sobre los estilos predeterminados del widget para adaptar la apariencia según sus necesidades.
+# Wiki para la Personalización de Estilos de ChatBot GO!
 
-A continuación se presenta el CSS predeterminado del widget con comentarios explicativos sobre cada sección y propiedad. Esto servirá como referencia para realizar ajustes específicos en tu propio CSS:
-```css
-@keyframes pulse {
-    /* Animación de pulso para el ícono del chat en estado colapsado */
-    0% {
-        transform: scale(1);
-        box-shadow: 0 0 0 0 rgba(22, 215, 88, 0.7);
-    }
-    70% {
-        transform: scale(1.1);
-        box-shadow: 0 0 10px 10px rgba(22, 215, 88, 0);
-    }
-    100% {
-        transform: scale(1);
-        box-shadow: 0 0 0 0 rgba(22, 215, 88, 0);
-    }
-}
+El widget **ChatBot GO!** permite personalizar su apariencia mediante variables de CSS, facilitando la adaptación visual del componente a las necesidades de cada proyecto sin necesidad de modificar directamente el archivo CSS original. A continuación, se explica cómo utilizar estas variables para cambiar aspectos específicos del estilo del widget.
 
-:host(:not([collapsed])) {
-    /* Estilos del widget expandido */
-    display: block;
-    border-radius: 8px;
-    background-color: transparent;
-    width: 300px;
-    height: 400px;
-    overflow: hidden;
-    position: fixed;
-    bottom: 16px;
-    right: 16px;
-    transition: all 0.5s ease-in-out; /* Transición suave */
-}
-
-:host([collapsed]) {
-    /* Estilos del widget colapsado */
-    height: 100px;
-    background-color: transparent;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.3s ease;
-    flex-direction: row;
-    width: auto;
-    bottom: 16px;
-    right: 16px;
-}
-
-:host([collapsed]) .chat-header {
-    /* Cabecera en estado colapsado */
-    width: 70px;
-    height: 70px;
-    padding: 10px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(3deg, rgba(0,112,38,1) 0%, rgba(0,138,47,1) 47%, rgba(23,217,88,1) 100%);
-    white-space: nowrap;
-    animation: pulse 2s infinite;
-}
-
-:host([collapsed]) .chat-header img {
-    /* Icono del chatbot en modo colapsado */
-    width: 45px;
-    height: 45px;
-    padding: 10px;
-}
-
-:host([collapsed]) .welcome-bubble {
-    /* Burbuja de bienvenida al colapsar */
-    background-color: #007bff;
-    color: white;
-    padding: 10px;
-    border-radius: 20px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    font-size: 14px;
-    animation: fadein 0.5s, fadeout 0.5s 4.5s;
-    flex: 1;
-}
-
-@keyframes fadein {
-    from { opacity: 0; }
-    to { opacity: 1; }
-}
-
-@keyframes fadeout {
-    from { opacity: 1; }
-    to { opacity: 0; }
-}
-
-.chat-header {
-    /* Cabecera del chat en modo expandido */
-    padding: 8px;
-    background: linear-gradient(3deg, rgba(0,112,38,1) 0%, rgb(7, 167, 60) 47%, rgba(23,217,88,1) 100%);
-    color: #ffffff;
-    font-weight: bold;
-    border-radius: 8px 8px 0 0;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    cursor: pointer;
-}
-
-.chat-header span {
-    flex-grow: 1;
-    padding-left: 10px;
-}
-
-.messages {
-    /* Área de mensajes */
-    flex: 1;
-    overflow-y: auto;
-    padding: 24px;
-    font-size: 14px;
-    background-color: #ffffff;
-    border-left: 1px solid #f4f2f2;
-    border-right: 1px solid #f4f2f2;
-}
-
-.user-message {
-    /* Estilo de los mensajes del usuario */
-    background-color: #D4F1DE;
-    padding: 10px;
-    border-radius: 10px;
-    max-width: 80%;
-    align-self: flex-end;
-}
-
-.bot-message {
-    /* Estilo de los mensajes del bot */
-    background-color: #E5E5EA;
-    padding: 10px;
-    border-radius: 10px;
-    max-width: 80%;
-    align-self: flex-start;
-}
-
-.input-area {
-    /* Área de entrada de texto */
-    display: flex;
-    padding: 8px;
-    background-color: #ffffff;
-    border: 1px solid #f4f2f2;
-}
-
-input:focus {
-    /* Estilo del campo de entrada al recibir foco */
-    border-color: #16D758;
-    box-shadow: 0 0 5px rgba(22, 215, 88, 0.5);
-}
-
-button {
-    /* Botón de enviar */
-    padding: 8px 16px;
-    border: none;
-    background-color: #05ac3c;
-    color: #fff;
-    border-radius: 4px;
-    cursor: pointer;
-}
-```
 ## Instrucciones de Personalización
-Para modificar el estilo del widget, los usuarios pueden agregar un archivo CSS propio en su proyecto y redefinir las clases o selectores deseados. Los estilos en el archivo CSS personalizado sobrescribirán las reglas predeterminadas del widget debido a la cascada de CSS.
-A continuación se presenta un ejemplo de personalización en CSS para el widget ChatBot GO!. Este CSS se puede agregar a su propio archivo `index.html` para ajustar la apariencia del chatbot:
 
-### Ejemplo de Personalización del CSS
+Para personalizar el estilo del widget **ChatBot GO!**, defina las variables CSS en su propio archivo de estilos o directamente en el archivo HTML que incluya el componente. A continuación se detallan las variables disponibles y su función.
+
+### Ejemplo de Implementación
+
+A continuación, se muestra un ejemplo de cómo definir estas variables en un archivo CSS para cambiar la apariencia del widget:
+
 ```css
-/* Personalizar la apariencia del contenedor cuando el chat está expandido */
-chat-bot:not([collapsed]) {
-    background-color: #f9f9f9;
-    border: 2px solid #e0e0e0;
-    border-radius: 12px;
+chat-bot {
+    --chat-border-radius: 12px;
+    --chat-background-color: #f9f9f9;
+    --chat-width: 350px;
+    --chat-height: 450px;
+    --welcome-bubble-background: #ffcc00;
+    --welcome-bubble-color: #333;
+    --chat-header-background: linear-gradient(45deg, #ff6f61, #ff9966);
+    --messages-background-color: #f5f5f5;
+    --user-message-background: #ffe5d4;
+    --bot-message-background: #e0f7fa;
+    --button-background: #ff6f61;
 }
-
-/* Cambiar el estilo de la cabecera en modo expandido */
-chat-bot .chat-header {
-    background: linear-gradient(45deg, #ff6f61, #ff9966);
-    color: #fff;
-    font-size: 16px;
-    border-radius: 12px 12px 0 0;
-}
-
-/* Modificar el mensaje de bienvenida */
-chat-bot .welcome-bubble {
-    background-color: #ffcc00;
-    color: #333;
-    font-weight: bold;
-}
-
-/* Cambiar el estilo de los mensajes del usuario */
-chat-bot .user-message {
-    background-color: #ffe5d4;
-    color: #333;
-    font-size: 15px;
-    border-radius: 15px 15px 0 15px;
-}
-
-/* Cambiar el estilo de los mensajes del bot */
-chat-bot .bot-message {
-    background-color: #e0f7fa;
-    color: #00796b;
-    font-size: 15px;
-    border-radius: 15px 15px 15px 0;
-}
-
-/* Personalizar el área de entrada de texto */
-chat-bot .input-area {
-    background-color: #f1f1f1;
-    border-top: 2px solid #e0e0e0;
-}
-
-/* Cambiar el estilo del botón de enviar */
-chat-bot button {
-    background-color: #ff6f61;
-    color: #fff;
-    font-weight: bold;
-    border-radius: 8px;
-    padding: 10px 20px;
-}
-
 ```
-### Explicación de Personalización
-* **Contenedor Expandido:** Cambia el color de fondo y el borde del widget cuando está expandido.
-* **Cabecera:** Ajusta el fondo de la cabecera con un degradado, cambia el color del texto y aumenta el tamaño de la fuente.
-* **Mensaje de Bienvenida:** Cambia el color de fondo y el texto para que sea más llamativo.
-* **Mensajes de Usuario y Bot:** Aplica colores personalizados y redondea los bordes para darle un estilo más suave.
-* **Área de Entrada:** Cambia el fondo y agrega un borde en la parte superior para separar el área de entrada de los mensajes.
-* **Botón de Enviar:** Personaliza el color de fondo y texto del botón de enviar, dándole un estilo más destacado.
-Este ejemplo muestra cómo puedes modificar varios aspectos visuales del widget para adaptarlo a tus necesidades de diseño.
+
+### Descripción de Variables de Personalización
+
+| Variable                          | Descripción                                                                                           | Valor Predeterminado         |
+|-----------------------------------|-------------------------------------------------------------------------------------------------------|-------------------------------|
+| `--chat-border-radius`            | Define el radio de los bordes del widget en modo expandido.                                           | `8px`                         |
+| `--chat-background-color`         | Color de fondo del widget en modo expandido.                                                          | `transparent`                 |
+| `--chat-width`                    | Ancho del widget en modo expandido.                                                                   | `300px`                       |
+| `--chat-height`                   | Altura del widget en modo expandido.                                                                  | `400px`                       |
+| `--chat-bottom-position`          | Posición desde la parte inferior de la pantalla.                                                      | `16px`                        |
+| `--chat-right-position`           | Posición desde la parte derecha de la pantalla.                                                       | `16px`                        |
+| `--welcome-bubble-background`     | Color de fondo de la burbuja de bienvenida.                                                           | `#007bff`                     |
+| `--welcome-bubble-color`          | Color del texto de la burbuja de bienvenida.                                                          | `white`                       |
+| `--welcome-bubble-padding`        | Espaciado interno de la burbuja de bienvenida.                                                        | `10px`                        |
+| `--welcome-bubble-radius`         | Bordes redondeados de la burbuja de bienvenida.                                                       | `20px`                        |
+| `--welcome-bubble-font-size`      | Tamaño de la fuente de la burbuja de bienvenida.                                                      | `14px`                        |
+| `--chat-header-background`        | Color o degradado de fondo de la cabecera del chat en modo expandido.                                 | Degradado verde               |
+| `--chat-header-color`             | Color del texto en la cabecera del chat.                                                              | `#fff`                        |
+| `--chat-header-padding`           | Espaciado interno de la cabecera del chat.                                                            | `8px`                         |
+| `--chat-header-radius`            | Bordes redondeados de la cabecera en modo expandido.                                                  | `8px 8px 0 0`                 |
+| `--messages-padding`              | Espaciado interno del área de mensajes.                                                               | `24px`                        |
+| `--messages-font-size`            | Tamaño de la fuente en los mensajes.                                                                  | `14px`                        |
+| `--messages-background-color`     | Color de fondo del área de mensajes.                                                                  | `#ffffff`                     |
+| `--messages-border`               | Borde del área de mensajes.                                                                           | `1px solid rgb(244, 242, 242)`|
+| `--user-message-background`       | Color de fondo para los mensajes del usuario.                                                         | `#D4F1DE`                     |
+| `--user-message-padding`          | Espaciado interno de los mensajes del usuario.                                                        | `10px`                        |
+| `--user-message-radius`           | Bordes redondeados de los mensajes del usuario.                                                       | `10px`                        |
+| `--bot-message-background`        | Color de fondo para los mensajes del bot.                                                             | `#E5E5EA`                     |
+| `--bot-message-padding`           | Espaciado interno de los mensajes del bot.                                                            | `10px`                        |
+| `--bot-message-radius`            | Bordes redondeados de los mensajes del bot.                                                           | `10px`                        |
+| `--input-area-padding`            | Espaciado interno del área de entrada de texto.                                                       | `8px`                         |
+| `--input-area-background`         | Color de fondo del área de entrada de texto.                                                          | `#ffffff`                     |
+| `--input-area-border`             | Borde del área de entrada de texto.                                                                   | `1px solid rgb(244, 242, 242)`|
+| `--button-background`             | Color de fondo del botón de envío.                                                                    | `#05ac3c`                     |
+| `--button-color`                  | Color del texto del botón de envío.                                                                   | `#fff`                        |
+| `--button-radius`                 | Bordes redondeados del botón de envío.                                                                | `4px`                         |
+
+### Aplicación de Estilos
+
+Defina estas variables en el CSS de su proyecto para adaptar la apariencia del widget **ChatBot GO!**. El navegador aplicará estos valores sobre los estilos predeterminados, permitiendo una personalización visual completa sin modificar el código base del componente.
