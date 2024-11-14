@@ -7,6 +7,7 @@
 - **Interfaz personalizable**: Modifica el aspecto y comportamiento del chatbot según tus preferencias.
 - **Modo colapsado y expandido**: El widget puede colapsarse para ahorrar espacio y expandirse cuando se necesite una interacción completa.
 - **Mensajes de bienvenida configurables**: Permite definir el texto y la duración del mensaje de bienvenida.
+- **Configuración de imagen flexible**: Incluye una imagen de logo predeterminada que puede ser personalizada mediante el atributo img en el chat-bot.html.
 - **Configuraciones flexibles**: Carga de configuraciones desde un archivo `config.json` para una implementación simplificada.
 
 ## Requisitos de Implementación
@@ -71,7 +72,7 @@ A continuación, se describe el significado de cada atributo que se puede utiliz
 
 **name**: Define el nombre que se mostrará en el encabezado del chatbot.
 
-**img**: URL de la imagen del logo del chatbot.
+**img**: URL de la imagen del logo del chatbot. Si no se proporciona, se usará la imagen predeterminada configurada en codigo html img="../component/assets/chat.png".
 
 **welcome-message**: Texto del mensaje de bienvenida que se mostrará al iniciar el chatbot.
 
