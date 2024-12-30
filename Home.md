@@ -23,7 +23,7 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 [Preguntas Frecuentes](https://github.com/morrisopazo/chatbot-go-docs/wiki/Preguntas-Frecuentes)
 [Requerimientos de Otras Funcionalidades](https://github.com/morrisopazo/chatbot-go-docs/wiki/Requerimientos-de-Otras-Funcionalidades)
 [Widget](https://github.com/morrisopazo/chatbot-go-docs/wiki/Widget)
-[Widget ‐ Personalización de Estilos](https://github.com/morrisopazo/chatbot-go-docs/wiki/Widget-%E2%80%90-Personalizaci%C3%B3n-de-Estilos-de-ChatBot-Go!)
+[Widget ‐ Personalización de Estilos](https://github.com/morrisopazo/chatbot-go-docs/wiki/Widget-%E2%80%90-Personalizaci%C3%B3n-de-Estilos)
 
 # Asistente Lumin Bot
 Puede interactuar con nuestro asistente personalizado [Lumin](https://go.morrisopazo-datascience.com/), el cual es capaz de responder sobre cualquier consulta que tenga de nuestro producto ChatBot Go!
