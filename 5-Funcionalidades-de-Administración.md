@@ -1,4 +1,4 @@
-# Acceso a las funcionalidades de administrador
+# 5.1 Acceso a las funcionalidades de administrador
 1. Inicie sesión como un usuario administrador. Verá la pantalla principal de ChatBot Go!
 2. Diríjase a la parte inferior izquierda de la aplicación, presione el botón **"..."** para abrir el menú de administración.
 3. Utilice este menú para acceder a las distintas funciones de administrador explicadas a continuación.
@@ -6,8 +6,8 @@
   <img src="https://github.com/morrisopazo/chatbot-go-docs/blob/main/assets/go_menu_ESP.png" />
 </p>
 
-# 1 Administración de usuarios
-## 1.1 Tipos de Usuario
+# 5.2 Administración de usuarios
+## 5.2.1 Tipos de Usuario
 **Guest (Invitado)**
 - No requiere credenciales para interactuar.
 - Almacena pero no accede a su historial de conversaciones.
@@ -24,7 +24,7 @@
 - Capacidad de configuración de la integración con WhatsApp.
 - Capacidad para ver el estado de la aplicación y reiniciar los servicios en caso de fallo.
 
-## 1.2 Creación de un nuevo usuario
+## 5.2.2 Creación de un nuevo usuario
 1. Diríjase al menú presionando el botón **"..."** en la parte inferior.
 2. Seleccione la opción **"Administración de Usuarios"**.
 3. Se encontrará en la pestaña **"Crear Usuarios"**, ingrese los datos requeridos.
@@ -42,7 +42,7 @@ Si el usuario ya existe, puede realizar algunos cambios sobre él como administr
   <img src="https://github.com/morrisopazo/chatbot-go-docs/blob/main/assets/go_usermenu_admin_ESP.png" />
 </p>
 
-# 2 Menú de Servicio
+# 5.3 Menú de Servicio
 Esta opción además de tener funciones informativas del estado de la aplicación, también permitirá reiniciar los servicios de su despliegue en caso exista alguna falla.
 - **Estado de Backend**: información sobre los recursos que soportan el backend de la aplicación.
 - **Estado de Whatsapp**: información sobre los recursos que soportan el servicio de whatsapp de la aplicación.
@@ -56,7 +56,7 @@ Esta opción además de tener funciones informativas del estado de la aplicació
 > ### Nota
 > - Cuando envíe un correo electrónico a chatbotgo@morrisopazo.com, además de detallar el problema con la mayor precisión posible, le pedimos que adjunte dicha captura de pantalla.
 
-# 3 Menú de WhatsApp
+# 5.4 Menú de WhatsApp
 1. Diríjase al menú presionando el botón **"..."** en la parte inferior y seleccione la opción **"Menú de WhatsApp"**
 2. Podrá vincular ChatBot Go! a su cuenta de WhatsApp utilizando la opción **Activar Modo Código QR**.
 3. Esto requerirá que usted escanee el QR generado desde su aplicativo móvil de WhatsApp, similar al comportamiento de WhatsApp Web.
@@ -73,7 +73,7 @@ Esta opción además de tener funciones informativas del estado de la aplicació
 > - Esta funcionalidad no incluye una opción para llenado de formularios o intervención humana programada.
 > - Es **muy recomendable** contar con un número de WhatsApp exclusivo para comunicaciones con clientes.
 
-# 4 Administración de Archivos
+# 5.5 Administración de Archivos
 1. Diríjase al menú presionando el botón **"..."** en la parte inferior y seleccione la opción **"Administración de Archivos"**
 2. Verá una ventana en la que se muestran las colecciones de archivos como carpetas. Es **requerido** elegir una colección para subir un archivo.
 3. Se listarán los archivos incluidos en la colección, tendrá la opción de visualizarlos como lista o íconos.
@@ -89,7 +89,7 @@ Esta opción además de tener funciones informativas del estado de la aplicació
   <img src="https://github.com/morrisopazo/chatbot-go-docs/blob/main/assets/go_documents_menu1_ESP.png" />
 </p>
 
-## 4.1 Colección Pública
+## 5.5.1 Colección Pública
 La colección **public** por defecto será persistente, incluso cuando no contenga documentos esta será visible para el usuario. Esta colección por defecto será la única disponible para **usuarios invitados**, es decir, cualquier información disponible aquí será accesible por usuarios sin cuenta en la aplicación.
 
 Podrá ubicar esta colección rápidamente mediante el ícono del **candado**.
