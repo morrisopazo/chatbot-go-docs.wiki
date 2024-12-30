@@ -5,3 +5,5 @@ Cualquier funcionalidad no contemplada en este documento **será considerado un 
 - Procesamiento de imágenes y/o información estructurada (tablas excel)
 - Pre-procesamiento de documentos utilizados en la aplicación
 - Acceso a fuentes de información alojadas en bases de datos
+
+Consultar con el equipo de Morris & Opazo para la recepción de cualquier requerimiento adicional.
