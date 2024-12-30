@@ -18,7 +18,7 @@ Para incluir en link en una imagen:
 
 > **Nota.** Recuerde que debe tener acceso como administrador a dichas páginas o aplicaciones para poder modificarlas e incluir el enlace.
 
-### Observe el siguiente ejemplo:
+# 7.1 Observe el siguiente ejemplo:
 <a href="https://go.morrisopazo-datascience.com" style="font-family:arial;font-decorarion:none !Important; color:#000000;" target="_blank">
     <b>¿TE AYUDAMOS?</b>
 </a>
