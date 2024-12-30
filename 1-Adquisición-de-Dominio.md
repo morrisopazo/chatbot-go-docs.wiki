@@ -8,7 +8,7 @@ Para tener una orientación general del proceso de adquisición de dominios y lo
   <img src="https://github.com/morrisopazo/chatbot-go-docs/blob/main/assets/domain_flow_chart_ESP.png" />
 </p>
 
-# 1 Compra de Nuevo Dominio en AWS
+# 1.1 Compra de Nuevo Dominio en AWS
 1. Diríjase al servicio [AWS Route 53 > Register Domains](https://us-east-1.console.aws.amazon.com/route53/domains/home?region=us-east-1#/)
 2. Haga clic en el botón amarillo **Register Domains** y utilice la caja de texto para buscar un dominio acorde con su marca o preferencia. Vea la captura a continuación:
 
@@ -37,13 +37,13 @@ Para tener una orientación general del proceso de adquisición de dominios y lo
 > - Si necesita ayuda con este proceso estamos dispuestos a apoyar coordinando una reunión previamente.
 > - La compra de dominio desde Route 53 **no se puede efectuar con créditos de la cuenta de AWS**, por el contrario, se descontará del medio de pago configurado para la cuenta.
 
-# 2 Configuración de Dominio Adquirido en otro Proveedor
+# 1.2 Configuración de Dominio Adquirido en otro Proveedor
 En el caso de que usted cuente con un dominio ya adquirido por otros proveedores de dominio (GoDaddy, Hostinger, etc.) podremos configurar un **subdominio** en su cuenta de AWS.
 
 > ### Nota
 > Si el **proveedor de dominio externo no es apto** según la evaluación de nuestros técnicos, tendrá que seguir las instrucciones del anterior punto para comprar un nuevo dominio en AWS.
 
-## 2.1 Inclusión de Registros NS
+## 1.2.1 Inclusión de Registros NS
 1. El equipo técnico encargado del despliegue generará una serie de registros que usted deberá incluir en su proveedor de dominio.
 2. Diríjase a la consola de su proveedor, seleccione el dominio correspondiente.
 3. Diríjase a la opción para crear registros del dominio (generalmente llamados **registros NS**).
