@@ -1,6 +1,4 @@
-# Wiki para la Personalización de Estilos de ChatBot GO!
-
-El widget **ChatBot GO!** permite personalizar su apariencia mediante variables de CSS, facilitando la adaptación visual del componente a las necesidades de cada proyecto sin necesidad de modificar directamente el archivo CSS original. A continuación, se explica cómo utilizar estas variables para cambiar aspectos específicos del estilo del widget.
+El widget **ChatBot Go!** permite personalizar su apariencia mediante variables de CSS, facilitando la adaptación visual del componente a las necesidades de cada proyecto sin necesidad de modificar directamente el archivo CSS original. A continuación, se explica cómo utilizar estas variables para cambiar aspectos específicos del estilo del widget.
 
 ## Instrucciones de Personalización
 
