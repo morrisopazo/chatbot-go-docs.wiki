@@ -10,9 +10,9 @@ ChatBot Go! se instala con un conjunto de imágenes predeterminadas que pertenec
 </p>
 
 3. **Sustitución de Imágenes**: Sustituya las imágenes predeterminadas con las de su propia marca, asegurándose de mantener el mismo nombre, resolución y extensión de los archivos originales. Actualmente se recomienda contar con:
-  - Un ícono con el logo de la empresa, sin fondo, formato **png**
-  - Una imagen con el logo y nombre de la empresa, con fondo, formato **png**
-  - Una imagen con el logo y nombre de la empresa, sin fondo, formato **png**
+   - Un ícono con el logo de la empresa, sin fondo, formato **png**
+   - Una imagen con el logo y nombre de la empresa, con fondo, formato **png**
+   - Una imagen con el logo y nombre de la empresa, sin fondo, formato **png**
 
 4. **Sustitución de Colores**: Dentro de la estructura del archivo descomprimido, diríjase a la ruta **/static/css/colours.css**, aquí reemplace los colores predeterminados por valores hexadecimales, siga la siguiente estructura:
 ```
