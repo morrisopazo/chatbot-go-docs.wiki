@@ -23,4 +23,4 @@
 # 6.3 Consideraciones Adicionales
 - Los servicios de ChatBot Go! no se encontrarán disponibles instantáneamente luego de un reinicio de estos, deberán pasar unos minutos antes de que pueda hacer uso de su aplicación.
 - La velocidad de respuesta depende de varios factores y actualmente no es posible personalizar la ralentización o aceleración de estas.
-- Los logos del cliente deben cumplir con especificaciones en cuanto a nombre de archivos, extensión, calidad, tamaño y resolución, como se detalla en el apartado [Personalización de Marca](https://github.com/morrisopazo/chatbot-go-docs/wiki/4.-Personalizaci%C3%B3n-de-Marca).
+- Los logos del cliente deben cumplir con especificaciones en cuanto a nombre y tipo de archivos (.png), tal y como se detalla en la sección [Personalización de la WebApp](https://github.com/morrisopazo/chatbot-go-docs/wiki/4-Personalizaci%C3%B3n-de-la-WebApp).
