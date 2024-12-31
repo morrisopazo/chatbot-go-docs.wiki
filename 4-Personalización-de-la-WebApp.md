@@ -1,6 +1,6 @@
 # 4.1 Imágenes por Defecto
 
-ChatBot Go! se instala con un conjunto de imágenes predeterminadas que pertenecen a [MorrisOpazo.com](MorrisOpazo.com). Estas imágenes están contenidas en un archivo comprimido denominado [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip). Este archivo sirve como referencia para conocer el tamaño, nombre, resolución y extensión de las imágenes.
+ChatBot Go! se instala con un conjunto de imágenes predeterminadas que pertenecientes al propio producto. Estas imágenes están contenidas en un archivo comprimido denominado [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip). Este archivo sirve como referencia para conocer el tamaño, nombre y extensión de las imágenes.
 
 # 4.2 Pasos para Personalizar Imágenes y Colores
 1. **Descarga del Archivo**: Descargue el archivo comprimido [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip) desde la fuente proporcionada, será necesario haber iniciado sesión en una cuenta AWS.
@@ -9,7 +9,10 @@ ChatBot Go! se instala con un conjunto de imágenes predeterminadas que pertenec
   <img src="https://github.com/morrisopazo/chatbot-go-docs/blob/main/assets/media_structure.png" />
 </p>
 
-3. **Sustitución de Imágenes**: Sustituya las imágenes predeterminadas con las de su propia marca, asegurándose de mantener el mismo nombre, resolución y extensión de los archivos originales.
+3. **Sustitución de Imágenes**: Sustituya las imágenes predeterminadas con las de su propia marca, asegurándose de mantener el mismo nombre, resolución y extensión de los archivos originales. Actualmente se recomienda contar con:
+  - Un ícono con el logo de la empresa, sin fondo, formato **png**
+  - Una imagen con el logo y nombre de la empresa, con fondo, formato **png**
+  - Una imagen con el logo y nombre de la empresa, sin fondo, formato **png**
 
 4. **Sustitución de Colores**: Dentro de la estructura del archivo descomprimido, diríjase a la ruta **/static/css/colours.css**, aquí reemplace los colores predeterminados por valores hexadecimales, siga la siguiente estructura:
 ```
