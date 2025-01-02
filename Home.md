@@ -9,7 +9,7 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 [3 Firma de Modelos AWS Bedrock](https://github.com/morrisopazo/chatbot-go-docs/wiki/3-Firma-de-Modelos-AWS-Bedrock)
 
 ## Después del Despliegue
-[4 Personalización de la WebApp](https://github.com/morrisopazo/chatbot-go-docs/wiki/4-Personalizaci%C3%B3n-de-la-WebApp)
+[4 Personalización de la Interfaz](https://github.com/morrisopazo/chatbot-go-docs/wiki/4-Personalizaci%C3%B3n-de-la-Interfaz)
 
 [5 Funcionalidades de Administración](https://github.com/morrisopazo/chatbot-go-docs/wiki/5-Funcionalidades-de-Administraci%C3%B3n)
 
