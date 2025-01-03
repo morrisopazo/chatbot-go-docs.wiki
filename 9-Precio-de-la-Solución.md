@@ -3,7 +3,7 @@
 El precio de esta solución tiene una base de **$420** mensuales, incrementando sus costos según el uso que se le de a esta solución: cantidad de documentos cargados y cantidad de interacción con el bot.
 
 ## 9.2 Pausar la aplicación para ahorrar costos
-Actualmente, ChatBot Go! no cuenta con una característica para pausar los servicios asociados de forma interactiva. Para pausar la aplicación es necesario dar de baja algunos servicios manualmente. A continuación se detallan los pasos:
+Actualmente, ChatBot Go! no cuenta con una característica para pausar los servicios asociados de forma interactiva. Si usted aún desea pausar estos servicios, tendrá que hacerlo de forma manual, recuerde que esto es bajo su responsabilidad. A continuación se detallan los pasos:
 > **Precaución**
 > - El equipo de Morris & Opazo y el equipo de ChatBot Go! no recomiendan el apagado de estos servicios, menos aún si usted como cliente no está familiarizado con la consola AWS.
 > - Morris & Opazo y el equipo de ChatBot Go! no se harán responsables por cualquier inconveniente que se presente debido a la manipulación de cualquier recurso asociado al proyecto de ChatBot Go!
@@ -25,8 +25,7 @@ Actualmente, ChatBot Go! no cuenta con una característica para pausar los servi
 2. Luego seleccioné el menú **Databases** y observe el cluster nombrad **chat-aurora-vector**
 3. Nuevamente, verifique los tags del recurso como se mostró en la anterior sección
 4. Seleccione el cluster y haga clic en **Actions > Stop temporarily**, lea con detenimiento la pantalla de confirmación
-![image](https://github.com/user-attachments/assets/983284f3-1f04-452d-a07c-282511389b55)
-
 5. Actualmente, el tiempo máximo de pausa será de 7 días, después el servicio de RDS se encontrará disponible nuevamente
+![image](https://github.com/user-attachments/assets/983284f3-1f04-452d-a07c-282511389b55)
 
  
