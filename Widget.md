@@ -86,7 +86,7 @@ A continuación, se describe el significado de cada atributo que se puede utiliz
 
 **collapsible**: Habilita la opción de colapsar y expandir el chatbot.
 ## Personalización Avanzada
-[Personalización del CSS](https://github.com/morrisopazo/chatbot-go-docs/wiki/Personalizaci%C3%B3n-del-CSS): Puedes cambiar el diseño del widget editando el archivo `ChatBot.css` según sus necesidades.
+[Personalización del CSS](https://github.com/morrisopazo/chatbot-go-docs/wiki/Widget-%E2%80%90-Personalizaci%C3%B3n-de-Estilos): Puedes cambiar el diseño del widget editando el archivo `ChatBot.css` según sus necesidades.
 
 **POR REVISAR**: Para una personalización de la lógica, modifica el archivo `ChatBot.js` y añade nuevas funcionalidades o ajustes a la clase principal.
 
