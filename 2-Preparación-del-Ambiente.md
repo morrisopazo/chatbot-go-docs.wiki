@@ -23,7 +23,7 @@ Antes de crear el acceso para los técnicos, se solicitará que cargue algunas p
 ![image](https://github.com/user-attachments/assets/5469081a-f235-451b-94e0-2c63cb2d77b6)
 4. Compruebe que el usuario fue correctamente creado.
 5. Envíe estas credenciales al equipo técnico como un **archivo .csv**, ellos se encargarán de configurar y verificar el acceso.
-![image](https://github.com/user-attachments/assets/fb12cdb4-6302-42a7-96dd-e3eae3c7686e)
+![image](https://github.com/user-attachments/assets/31e803f4-81e9-40c9-b439-5aa5741409b2)
 
 ## 2.1.3 Creación de Rol de Despliegue
 Los técnicos se encargarán de realizar este proceso, esta guía es informativa.
