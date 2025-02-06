@@ -7,8 +7,8 @@ Para llevar a cabo el proceso de despliegue de ChatBot Go!, es indispensable con
 > ### Nota
 > - Es esencial que este acceso esté garantizado con suficiente antelación al proceso de despliegue, es importante coordinar con el equipo técnico previamente para determinar quién contará con el acceso a la cuenta.
 
-## 2.1.1 Creación de Políticas de Acceso
-Antes de crear el acceso para los técnicos, se solicitará que cargue algunas políticas siguiendo el principio de mínimos privilegios.
+## 2.1.1 Creación de Políticas de Acceso Personalizadas
+Antes de crear el acceso para los técnicos, se solicitará que cargue políticas personalizadas siguiendo el principio de mínimos privilegios.
 1. El equipo técnico se pondrá en contacto con usted, cargue las políticas compartidas en [IAM > Policies](https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/policies)
 2. Recuerde hacerlo en dos políticas independientes, de la misma forma que se compartieron los archivos.
 3. Compruebe que fueron creadas correctamente.
