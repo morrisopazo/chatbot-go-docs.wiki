@@ -85,3 +85,4 @@ Los técnicos se encargarán de realizar este proceso, esta guía es informativa
 	]
 }
 ```
+6. Finalmente compruebe que el rol fue creado correctamente.
