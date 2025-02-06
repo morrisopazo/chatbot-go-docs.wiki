@@ -33,7 +33,9 @@ Asegúrese de que hay disponibilidad suficiente para los recursos necesarios en 
 3. **Certificado SSL**: para que el dominio que redirija a la solución de ChatBot Go! pueda funcionar correctamente, será necesaria la creación y aprobación de un certificado SSL.
 4. **Modelos Bedrock:** el motor principal de la funcionalidad de IA Generativa de ChatBot Go! este servicio es usado tanto para procesar los documentos de entrada como para llevar un flujo conversacional con clientes cuando se necesite.
 
-# 2.4 Actividad en Cuentas de AWS Nuevas
-Para cuentas de AWS nuevas, es necesario generar alguna actividad que demuestre que la cuenta está activa antes de proceder con la compra de dominios. Para esto, será necesario mantener activa una instancia **t2.small** el suficiente tiempo para generar un gasto mínimo en la cuenta (apróx. 15 min).
+# 2.4 Actividad en Cuentas Nuevas de AWS
+Para cuentas nuevas de AWS es necesario generar operaciones que demuestren que la cuenta está activa, este proceso es previo a la compra de dominios, para evitar el bloqueo en esta adquisición.
 
-Si se requiere asistencia para este proceso, nuestro equipo está disponible para ayudar.
+Para poder demostrar que la cuenta está activa, será necesario levantar un servidor, una instancia EC2, del tipo **t2.small**. Esto deberá hacerse el suficiente tiempo para generar un gasto mínimo en la cuenta (apróx. 15 min).
+
+# 2.5
