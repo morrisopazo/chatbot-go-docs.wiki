@@ -38,12 +38,12 @@ Para cuentas nuevas de AWS es necesario generar operaciones que demuestren que l
 
 Para poder demostrar que la cuenta está activa, será necesario levantar un servidor, una instancia EC2, del tipo **t2.small**. Esto deberá hacerse el suficiente tiempo para generar un gasto mínimo en la cuenta (apróx. 15 min).
 
-# 2.5 Otorgar Acceso a Técnicos
-## 2.5.1 Asignación de Permisos a Usuario
-1. Antes de crear el acceso para los técnicos, se solicitará que cargue algunas políticas siguiendo el principio de mínimos privilegios.
-2. El equipo técnico se pondrá en contacto con usted, cargue las políticas compartidas en [IAM > Policies](https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/policies)
-3. Recuerde hacerlo en dos políticas independientes, de la misma forma que se compartieron los archivos.
-4. Compruebe que fueron creadas correctamente.
+# 2.5 Otorgar Acceso a Usuarios Técnicos
+## 2.5.1 Creación de Políticas de Acceso
+Antes de crear el acceso para los técnicos, se solicitará que cargue algunas políticas siguiendo el principio de mínimos privilegios.
+1. El equipo técnico se pondrá en contacto con usted, cargue las políticas compartidas en [IAM > Policies](https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/policies)
+2. Recuerde hacerlo en dos políticas independientes, de la misma forma que se compartieron los archivos.
+3. Compruebe que fueron creadas correctamente.
 ![image](https://github.com/user-attachments/assets/19f0ad7c-02c7-4aee-951c-c451021fe4f5)
 
 ## 2.5.2 Creación de Usuario IAM
@@ -56,3 +56,32 @@ Para poder demostrar que la cuenta está activa, será necesario levantar un ser
 4. Compruebe que el usuario fue correctamente creado.
 5. Envíe estas credenciales al equipo técnico como un **archivo .csv**, ellos se encargarán de configurar y verificar el acceso.
 ![image](https://github.com/user-attachments/assets/fb12cdb4-6302-42a7-96dd-e3eae3c7686e)
+
+## 2.5.3 Creación de Rol de Despliegue
+Los técnicos se encargarán de realizar este proceso, esta guía es informativa.
+1. Diríjase al servicio [IAM > Roles](https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/roles) y cree un nuevo rol.
+2. Seleccione en tipo de identidad **"AWS Account"**, seleccione otra cuenta e introduzca el ID de la cuenta indicada.
+![image](https://github.com/user-attachments/assets/936c1d46-fce8-4c39-ac73-985afd9b87b3)
+
+3. Nuevamente, seleccione las políticas personalizadas anteriormente generadas.
+![image](https://github.com/user-attachments/assets/65f01b91-5a05-4a15-b8de-f51a4b6124fb)
+
+4. Asigne el nombre **gh-actions-chatbot-go-role** al rol y presione el botón **Create Role**.
+5. Ingrese nuevamente al rol, seleccione la pestaña **Trust Policy** y edite en formato JSON con los siguientes permisos.
+```
+{
+	"Version": "2012-10-17",
+	"Statement": [
+		{
+			"Effect": "Allow",
+			"Principal": {
+				"AWS": "arn:aws:iam::ID_EXTERNAL_ACCOUNT:root"
+			},
+			"Action": [
+				"sts:AssumeRole",
+				"sts:TagSession"
+			]
+		}
+	]
+}
+```
