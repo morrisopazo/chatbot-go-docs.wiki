@@ -38,4 +38,21 @@ Para cuentas nuevas de AWS es necesario generar operaciones que demuestren que l
 
 Para poder demostrar que la cuenta está activa, será necesario levantar un servidor, una instancia EC2, del tipo **t2.small**. Esto deberá hacerse el suficiente tiempo para generar un gasto mínimo en la cuenta (apróx. 15 min).
 
-# 2.5
+# 2.5 Otorgar Acceso a Técnicos
+## 2.5.1 Asignación de Permisos a Usuario
+1. Antes de crear el acceso para los técnicos, se solicitará que cargue algunas políticas siguiendo el principio de mínimos privilegios.
+2. El equipo técnico se pondrá en contacto con usted, cargue las políticas compartidas en [IAM > Policies](https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/policies)
+3. Recuerde hacerlo en dos políticas independientes, de la misma forma que se compartieron los archivos.
+4. Compruebe que fueron creadas correctamente.
+![image](https://github.com/user-attachments/assets/19f0ad7c-02c7-4aee-951c-c451021fe4f5)
+
+## 2.5.2 Creación de Usuario IAM
+1. Ingrese a su cuenta AWS y diríjase al servicio de [IAM > Users](https://us-east-1.console.aws.amazon.com/iam/home?region=us-east-1#/users).
+2. Cree un usuario IAM, puede ser un nombre de su preferencia *(e.g. **dev-morris**)*, asegúrese que este tendrá acceso a la consola.
+![image](https://github.com/user-attachments/assets/1e607611-752d-450b-a6c6-80c81f3a007e)
+
+3. Asigne las políticas anteriormente creadas a este usuario.
+![image](https://github.com/user-attachments/assets/5469081a-f235-451b-94e0-2c63cb2d77b6)
+4. Compruebe que el usuario fue correctamente creado.
+5. Envíe estas credenciales al equipo técnico como un **archivo .csv**, ellos se encargarán de configurar y verificar el acceso.
+![image](https://github.com/user-attachments/assets/fb12cdb4-6302-42a7-96dd-e3eae3c7686e)
