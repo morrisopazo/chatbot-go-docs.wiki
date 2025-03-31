@@ -5,8 +5,9 @@
 
 > ### Nota
 > Existen restricciones tanto para habilitación de la capacidad de registro en “Developers Meta”, si la cuenta es nueva o ha estado inactiva, se solicitarán pasos de verificación y adicionalmente un tiempo de espera de confirmación.
-
-![image](https://github.com/user-attachments/assets/9c33ef58-4193-4b9e-9b01-c65b8082fee7)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9c33ef58-4193-4b9e-9b01-c65b8082fee7" />
+</p>
 
 4. No es necesario asociarlo a un portfolio empresarial, Siguiente
 5. En Casos de Uso seleccionaremos la opción Otro
@@ -14,8 +15,14 @@
 7. Nombramos nuestra aplicación
 8. La aplicación creada se verá de la siguiente manera desde la pantalla de **/apps**
 
-![image](https://github.com/user-attachments/assets/50942129-4435-425e-98c1-58c5ecfd5dba)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/50942129-4435-425e-98c1-58c5ecfd5dba" />
+</p>
 
-![image](https://github.com/user-attachments/assets/ea241c79-706e-4f3c-ad61-35b2ddad06e0)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ea241c79-706e-4f3c-ad61-35b2ddad06e0" />
+</p>
 
-![image](https://github.com/user-attachments/assets/70aa56c0-1d70-4706-b699-208cbea45161)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/70aa56c0-1d70-4706-b699-208cbea45161" />
+</p>
