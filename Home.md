@@ -22,7 +22,7 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 ## Extras
 [Preguntas Frecuentes](https://github.com/morrisopazo/chatbot-go-docs/wiki/Preguntas-Frecuentes)
 
-[Requerimientos de Otras Funcionalidades](https://github.com/morrisopazo/chatbot-go-docs/wiki/Requerimientos-de-Otras-Funcionalidades)
+[Requerimientos Adicionales](https://github.com/morrisopazo/chatbot-go-docs/wiki/Requerimientos-de-Otras-Funcionalidades)
 
 [Widget](https://github.com/morrisopazo/chatbot-go-docs/wiki/Widget)
 
