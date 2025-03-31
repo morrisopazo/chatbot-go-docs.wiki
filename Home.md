@@ -25,7 +25,7 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 ### WhatsApp
 [1 Verificación Portfolio Meta](https://github.com/morrisopazo/chatbot-go-docs/wiki/WhatsApp-%E2%80%90-1-Verificaci%C3%B3n-Portfolio-Meta)
 
-[2 Integración con Meta]()
+[2 Integración con Meta](https://github.com/morrisopazo/chatbot-go-docs/wiki/WhatsApp-%E2%80%90-2-Integraci%C3%B3n-con-Meta)
 
 [3 Integración con Twilio]()
 
