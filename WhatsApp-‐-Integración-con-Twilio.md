@@ -33,7 +33,7 @@ También es recomendado activar una característica de auto-recharge para que la
 2. Acceso a un número de teléfono (bandeja de entrada y llamadas telefónicas).
 3. Portfolio comercial verificado en plataforma Business Meta.
 
-> Nota.
+> ### Nota
 > Recuerde que el número de teléfono no debe estar asociado a una cuenta ya existente de Whatsapp Messaging o Whatsapp Business.
 
 ## 2.1 Requerimientos para Registro en Twilio
