@@ -1,5 +1,10 @@
 # 1.2 Creación de Portfolio Empresarial
-
+1. Diríjase al siguiente link [meta.business/overview](https://business.facebook.com/overview/)
+2. Seleccione la opción Crear Cuenta
+3. Rellene con los datos que se solicitan y presione crear
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/765676e0-505e-409b-928b-96e208d3afac" />
+</p>
 
 # 1.3 Creación de Aplicación en Developers Meta
 1. Dirigirse a [meta.developers/apps](https://developers.facebook.com/apps/) habiendo iniciado sesión con Meta o Facebook.
