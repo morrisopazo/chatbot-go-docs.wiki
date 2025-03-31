@@ -15,7 +15,6 @@ Twilio también hace uso de tokens de acceso para las interacciones con las herr
 - https://www.twilio.com/docs/usage/security
 
 # 1.3 Precio
-https://www.twilio.com/en-us/whatsapp/pricing
 
 Al crear una cuenta nueva, se necesitará hacer un upgrade a esta para obtener las capacidades completas de Twilio WhatsApp. Aquí se solicitará abonar un monto mínimo de $20 además de una verificación de identidad.
 
@@ -24,4 +23,7 @@ Para el caso de un bot conversacional a través de Twilio, el precio aplicado se
 
 
 También es recomendado activar una característica de auto-recharge para que la plataforma cargue un monto determinado cada vez que se alcance un monto mínimo. Podremos personalizar nuestras notificaciones al consumir estos créditos cargados.
+
+**Fuentes:**
+https://www.twilio.com/en-us/whatsapp/pricing
 https://help.twilio.com/articles/223135607-How-do-I-set-an-automatic-payment-recharge-trigger-
