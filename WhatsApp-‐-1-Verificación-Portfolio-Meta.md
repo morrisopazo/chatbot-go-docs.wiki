@@ -5,7 +5,7 @@ Debido a que Meta busca que todos los perfiles de la plataforma sean identificab
 3. **Portfolio Comercial:** habilita herramientas centradas en negocios, requiere estar asociado a un perfil personal y una página de Facebook. Además, para usarlo a nivel producto se requerirá pasar por un proceso de **verificación** en el cual se solicitará información real de la empresa.
 
 En conclusión, para pasar por este proceso es necesario contar con estos tres componentes, asegurando la suficiente actividad en ellos y la integridad de la información especificada.
-> ### Importante
+> ### Nota
 > Para no tener ningún problema con la verificación de portfolio, debemos asegurarnos que la información (nombre legal, dirección, página web, teléfono de contacto, etc.) de la **Página de Facebook** y del **Portfolio Comercial** son iguales. 
 
 <p align="center">
@@ -14,8 +14,12 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
 
 # 2 Creación de Portfolio Empresarial
 1. Diríjase al siguiente link [meta.business/overview](https://business.facebook.com/overview/)
-2. Seleccione la opción Crear Cuenta
-3. Rellene con los datos que se solicitan y presione crear
+2. Se solicitará iniciar sesión con una cuenta personal de Facebook.
+3. Ingrese el nombre del negocio, nombre de la persona y correo del negocio.
+4. Presione el botón *Crear* y espere a que se finalice el proceso.
+> ### Nota
+> Recuerde utilizar un perfil personal activo, la administración del portfolio podrá ser transferida posteriormente.
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/61c43f93-a512-4eef-9036-fc39a453f61a" />
 </p>
@@ -49,3 +53,18 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
 </p>
 
 # 4 Verificación de Portfolio Comercial
+## 4.1 Invitar Administradores de Portfolio
+1. Diríjase a [meta.business/business-users](https://business.facebook.com/latest/settings/business_users/)
+2. Elija el botón **Invitar a personas**
+3. Se abrirá un cuadro de diálogo, ingrese el correo electrónico de la persona (debe estar asociado a una cuenta de Facebook)
+4. Seleccione los permisos que desea otorgarle, al ser administrador deberá seleccionar **Control Total > Todo**
+5. En la sección de **Activos Comerciales** si cuenta con una app ya creada para WhatsApp, podrá seleccionarla, sino solo de al botón siguiente.
+6. Finalmente, se mostrará un resumen del acceso de este usuario al portfolio y los activos asignados.
+7. Seleccione **Enviar invitación**
+8. Ahora el usuario recibirá esta invitación a su correo, deberá aceptar y tendrá acceso total a la consola de administración del portfolio.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a7a01b76-f86d-427c-a88f-634f099bfd9c" />
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/71525965-ad32-463d-87b7-a4b7789b0a26" />
+</p>
