@@ -20,7 +20,9 @@ Al crear una cuenta nueva, se necesitará hacer un upgrade a esta para obtener l
 
 Para el caso de un bot conversacional a través de Twilio, el precio aplicado será en la modalidad de  Service conversation, así que elegiremos esta opción en la calculadora. Con una estimación de 1,000 conversaciones y 10 mensajes en cada una de estas (10,000 mensajes en total), el cobró estimado será de $50 para la región de Chile.
 
-![image](https://github.com/user-attachments/assets/319ef630-6491-4bc2-9c2b-beff15aafb26)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/319ef630-6491-4bc2-9c2b-beff15aafb26" />
+</p>
 
 También es recomendado activar una característica de auto-recharge para que la plataforma cargue un monto determinado cada vez que se alcance un monto mínimo. Podremos personalizar nuestras notificaciones al consumir estos créditos cargados.
 
