@@ -15,10 +15,12 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
 # 2 Creación de Página de Facebook
 1. Diríjase a su página de Facebook, en la parte superior derecha abra el menú desplegable.
 2. Seleccione el botón **Ver Todos los Perfiles**
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/20398f09-dd42-45eb-b59c-cfba29f41720" />
 </p>
 3. Seleccione **Crear nuevo perfil o página**
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/da11a47e-5f68-4038-b44a-71f290f477a5" />
 </p>
@@ -27,7 +29,7 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
 1. Diríjase al siguiente link [meta.business/overview](https://business.facebook.com/overview/)
 2. Se solicitará iniciar sesión con una cuenta personal de Facebook.
 3. Ingrese el nombre del negocio, nombre de la persona y correo del negocio.
-4. Presione el botón *Crear* y espere a que se finalice el proceso.
+4. Presione el botón **Crear** y espere a que se finalice el proceso.
 > ### Nota
 > Recuerde utilizar un perfil personal activo, la administración del portfolio podrá ser transferida posteriormente.
 
