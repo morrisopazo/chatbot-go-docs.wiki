@@ -4,5 +4,6 @@ Cualquier funcionalidad no contemplada en este documento **será considerado un 
 - Pre-procesamiento de documentos utilizados en la aplicación
 - Acceso a fuentes de información alojadas en bases de datos
 - Integración de la aplicación con CRMs externos
+- Integración de la aplicación con plataformas como Teams, Zendesk, etc.
 
 Consultar con el equipo de Morris & Opazo para la recepción de cualquier requerimiento adicional.
