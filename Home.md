@@ -19,6 +19,9 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 
 [8 Casos de Uso Implementados](https://github.com/morrisopazo/chatbot-go-docs/wiki/8-Casos-de-Uso-Implementados)
 
+## Integración Plataformas
+
+
 ## Extras
 [Preguntas Frecuentes](https://github.com/morrisopazo/chatbot-go-docs/wiki/Preguntas-Frecuentes)
 
