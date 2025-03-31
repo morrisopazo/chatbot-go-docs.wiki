@@ -96,7 +96,7 @@ Puedes considerar un **Messaging Service** como una agrupación de nivel superio
 2. Seleccione el WhatsApp sender creado e ingrese en su pantalla de configuración.
 3. Verá en la parte superior de la pantalla de configuración un selector con el título **Messaging Service**, y a su lado un link azul con la opción para crear un **Messaging Service**.
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f604101a-214c-4170-9a08-8dbe2ace7896" />
+  <img src="https://github.com/user-attachments/assets/f83dcdc6-db97-4e4d-966b-930a7c7842a0" />
 </p>
 
 4. Presione en el link azul y siga los pasos para crear este tipo de servicio.
