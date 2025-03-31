@@ -27,28 +27,24 @@ ChatBot Go! se instala con un conjunto de imágenes predeterminadas que pertenec
 4. **Sustitución de Colores**: Dentro de la estructura del archivo descomprimido, diríjase a la ruta **/static/css/colours.css**, aquí reemplace los colores predeterminados por valores hexadecimales, siga la siguiente estructura:
 ```
 .COLOUR_LOGIN_BACKGROUND_AND_LEFT_BAR {
-    /* Color de menú lateral y fondo de pantalla login */
-    background-color: #03588C;
+  background-color: #1f2224;
 }
 
 .FOOTER_LEFT_BAR {
-    /* Color footer de menú latera */
-    background-color: #111827;
+  background-color: #1f2224;
 }
 
 .BORDER_BUTTON_IN_LOGIN {
-    /* Color del borde del botón de login */
-    border-color: #27496D;
+  border-color: #071d3b;
 }
 
+
 .BUTTON_IN_LOGIN {
-    /* Color del botón de login */
-    background-color: #27496D  !important;
+  background-color: #071d3b  !important;
 }
 
 .BUTTON_IN_LOGIN:hover {
-    /* Color del botón de login al sobreponer el mouse */
-    background-color: #2F5A82 !important;
+  background-color: #05162b !important;
 }
 ```
 
