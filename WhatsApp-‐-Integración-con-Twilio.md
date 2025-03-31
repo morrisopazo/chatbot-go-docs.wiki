@@ -124,5 +124,8 @@ Cada uno de estos con atributos detallados de lo solicitado, además de acceso a
 3. Encontrará los campos **Webhook URL for incoming messages** y **Fallback URL for incoming messages**, además de un **Status callback URL**.
 4. Configure estos campos con la URL que habilitó para que el servicio de conversaciones fuera gestionado (asegúrese de que la comunicación sea encriptada mediante HTTPS).
 5. Finalmente guarde estos cambios.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6cd9b7aa-8af5-4412-9f3a-1070eb29291a" />
+</p>
 
 ## 3.4 Personalización de foto de perfil e información de WhatsApp
