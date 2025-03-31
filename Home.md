@@ -22,6 +22,7 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 [9 Precio de la Solución](https://github.com/morrisopazo/chatbot-go-docs/wiki/9-Precio-de-la-Soluci%C3%B3n)
 
 ## Integraciones
+### WhatsApp
 [Verificación Portfolio Meta] 
 
 [Integración con Meta]
