@@ -1,6 +1,6 @@
 # 4.1 Imágenes por Defecto
 
-ChatBot Go! se instala con un conjunto de imágenes predeterminadas que pertenecientes al propio producto. Estas imágenes están contenidas en un archivo comprimido denominado [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip). Este archivo sirve como referencia para conocer el tamaño, nombre y extensión de las imágenes.
+ChatBot Go! se instala con un conjunto de imágenes predeterminadas que pertenecientes al propio producto. Estas imágenes están contenidas en un archivo comprimido denominado [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.us-east-1.amazonaws.com/web-media-custom/go-web-custom.zip). Este archivo sirve como referencia para conocer el tamaño, nombre y extensión de las imágenes.
 
 # 4.2 Pasos para Personalizar Imágenes y Colores
 1. **Descarga del Archivo**: Descargue el archivo comprimido [web-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.amazonaws.com/web-media-custom/web-media-custom.zip) desde la fuente proporcionada, será necesario haber iniciado sesión en una cuenta AWS.
