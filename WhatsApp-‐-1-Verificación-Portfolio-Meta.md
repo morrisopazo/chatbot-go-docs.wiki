@@ -58,7 +58,7 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
 2. Elija el botón **Invitar a personas**
 3. Se abrirá un cuadro de diálogo, ingrese el correo electrónico de la persona (debe estar asociado a una cuenta de Facebook)
 4. Seleccione los permisos que desea otorgarle, al ser administrador deberá seleccionar **Control Total > Todo**
-5. En la sección de **Activos Comerciales** si cuenta con una app ya creada para WhatsApp, podrá seleccionarla, sino solo de al botón siguiente.
+5. En la sección de **Activos Comerciales** seleccione la aplicación creada en el anterior paso.
 6. Finalmente, se mostrará un resumen del acceso de este usuario al portfolio y los activos asignados.
 7. Seleccione **Enviar invitación**
 8. Ahora el usuario recibirá esta invitación a su correo, deberá aceptar y tendrá acceso total a la consola de administración del portfolio.
