@@ -38,19 +38,19 @@ También es recomendado activar una característica de auto-recharge para que la
 > Recuerde que el número de teléfono no debe estar asociado a una cuenta ya existente de Whatsapp Messaging o Whatsapp Business.
 
 ## 2.2 Upgrade de cuenta
-Para ser capaces de acceder a las funcionalidades completas de Twilio, será necesario actualizar nuestra cuenta.  Siga estos pasos:
-    1. Ingrese a su cuenta de Twilio
-    2. En la parte superior izquierda verá los créditos que tiene disponibles, y asu lado, el botón “Upgrade”
-    3. Este proceso solicitará la siguiente información:
-        a. ID de persona (licencia de manejo, pasaporte, visa o identificación nacional).
-        b. Información acerca de la empresa / persona individual: país, ciudad, dirección, código postal, nombre, número identificador de la empresa, página web, rubro.
-        c. Información de taxes si aplica.
-        d. Medio de pago para abonar a la cuenta.
-    4. Complete los pasos requeridos, recuerde que necesita una webcam para tomar foto de su ID.
-    5. Complete la información del negocio
-    6. Elija el monto a abonar en la cuenta, el mínimo es $20 y un máximo de $2,000
-    7. Le pedirá agregar un método de pago habilitado para tarjetas Visa o MasterCard.
-    8. Luego de realizar el pago, su cuenta contará con todas las herramientas necesarias para trabajar con Twilio.
+Para ser capaces de acceder a las funcionalidades completas de Twilio, será necesario actualizar nuestra cuenta. Siga estos pasos:
+1. Ingrese a su cuenta de Twilio
+2. En la parte superior izquierda verá los créditos que tiene disponibles, y asu lado, el botón “Upgrade”
+3. Este proceso solicitará la siguiente información:
+   a. ID de persona (licencia de manejo, pasaporte, visa o identificación nacional).
+   b. Información acerca de la empresa / persona individual: país, ciudad, dirección, código postal, nombre, número identificador de la empresa, página web, rubro.
+   c. Información de taxes si aplica.
+   d. Medio de pago para abonar a la cuenta.
+4. Complete los pasos requeridos, recuerde que necesita una webcam para tomar foto de su ID.
+5. Complete la información del negocio
+6. Elija el monto a abonar en la cuenta, el mínimo es $20 y un máximo de $2,000
+7. Le pedirá agregar un método de pago habilitado para tarjetas Visa o MasterCard.
+8. Luego de realizar el pago, su cuenta contará con todas las herramientas necesarias para trabajar con Twilio.
 
 **Fuentes:**
 - https://wiki.splynx.com/addons_modules/whatsapp/upgrade-twilio
