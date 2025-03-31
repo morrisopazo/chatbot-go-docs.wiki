@@ -89,7 +89,40 @@ Recuerde que Twilio hace uso de la API de **Whatsapp Meta**, por lo que también
 - https://www.twilio.com/docs/whatsapp/self-sign-up
 
 ## 3.2 Creación de WhatsApp Messaging Service
+Antes de poder utilizar el **WhatsApp Sender** a nivel productivo, será necesario crear un **Messaging Service**.
 
+Puedes considerar un **Messaging Service** como una agrupación de nivel superior de funcionalidades de mensajería en torno a un conjunto común de **senders**, características y configuración. Los mismos ajustes y configuración de características se aplican a todos los **senders** (números de código largo, códigos cortos, números sin cargo, etc.) en el grupo de Messaging Services.
+1. Diríjase a **Messaging > Senders > WhatsApp senders**.
+2. Seleccione el WhatsApp sender creado e ingrese en su pantalla de configuración.
+3. Verá en la parte superior de la pantalla de configuración un selector con el título **Messaging Service**, y a su lado un link azul con la opción para crear un **Messaging Service**.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e6df45f8-da0e-43f1-97c0-690754a620da" />
+</p>
+
+4. Presione en el link azul y siga los pasos para crear este tipo de servicio.
+5. Se solicitará asignar un nombre a este servicio de mensajería.
+6. También tendrá que asignar el **WhatsApp Sender** configurado a la **Sender Pool** de este servicio.
+7. Existen configuraciones adicionales que puede omitir por el momento.
+8. El servicio habrá sido creado.
+9. Ahora nuevamente diríjase al campo mostrado en el paso 3, seleccione el Messaging service que acaba de crear.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a2859999-a7ca-414c-b8c7-2dff91c5be77" />
+</p>
 
 ## 3.3 Integración de Webhook
+Para capturar los eventos de entrada de mensajes de usuarios y responder mediante una lógica personalizada, es necesario habilitar webhooks de respuesta y de verificación de estado del servicio.
+
+Los eventos que podemos capturar al recibir o enviar distintos tipos de mensaje a través de Whatsapp son los siguientes:
+- Mensajes de texto
+- Imágenes
+- Audio
+- Documentos
+
+Cada uno de estos con atributos detallados de lo solicitado, además de acceso a la información cuando el mensaje fue enviado, recibido o leído por el usuario.
+1. Diríjase a **Messaging > Senders > WhatsApp senders**.
+2. Seleccione el Whatsapp sender creado e ingrese en su pantalla de configuración.
+3. Encontrará los campos **Webhook URL for incoming messages** y **Fallback URL for incoming messages**, además de un **Status callback URL**.
+4. Configure estos campos con la URL que habilitó para que el servicio de conversaciones fuera gestionado (asegúrese de que la comunicación sea encriptada mediante HTTPS).
+5. Finalmente guarde estos cambios.
+
 ## 3.4 Personalización de foto de perfil e información de WhatsApp
