@@ -29,6 +29,7 @@ También es recomendado activar una característica de auto-recharge para que la
 - https://help.twilio.com/articles/223135607-How-do-I-set-an-automatic-payment-recharge-trigger-
 
 # 2 Creación de cuenta y configuración
+## 2.1 Requerimientos para Registro en Twilio
 1. Acceso a correo para creación de la cuenta.
 2. Acceso a un número de teléfono (bandeja de entrada y llamadas telefónicas).
 3. Portfolio comercial verificado en plataforma Business Meta.
@@ -36,7 +37,6 @@ También es recomendado activar una característica de auto-recharge para que la
 > ### Nota
 > Recuerde que el número de teléfono no debe estar asociado a una cuenta ya existente de Whatsapp Messaging o Whatsapp Business.
 
-## 2.1 Requerimientos para Registro en Twilio
 ## 2.2 Upgrade de cuenta
 # 3 Configuración Twilio + Whatsapp
 ## 3.1 Creación de WhatsApp Sender
