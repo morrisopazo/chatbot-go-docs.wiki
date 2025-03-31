@@ -15,16 +15,15 @@ Twilio también hace uso de tokens de acceso para las interacciones con las herr
 - https://www.twilio.com/docs/usage/security
 
 # 1.3 Precio
-
 Al crear una cuenta nueva, se necesitará hacer un upgrade a esta para obtener las capacidades completas de Twilio WhatsApp. Aquí se solicitará abonar un monto mínimo de $20 además de una verificación de identidad.
 
-Para el caso de un bot conversacional a través de Twilio, el precio aplicado será en la modalidad de  Service conversation, así que elegiremos esta opción en la calculadora. Con una estimación de 1,000 conversaciones y 10 mensajes en cada una de estas (10,000 mensajes en total), el cobró estimado será de $50 para la región de Chile.
+Para el caso de un bot conversacional a través de Twilio, el precio aplicado será en la modalidad de **Service conversation**, así que elegiremos esta opción en la calculadora. Con una estimación de 1,000 conversaciones y 10 mensajes en cada una de estas (10,000 mensajes en total), el cobró estimado será de $50 para la región de Chile.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/319ef630-6491-4bc2-9c2b-beff15aafb26" />
 </p>
 
-También es recomendado activar una característica de auto-recharge para que la plataforma cargue un monto determinado cada vez que se alcance un monto mínimo. Podremos personalizar nuestras notificaciones al consumir estos créditos cargados.
+También es recomendado activar una característica de **auto-recharge** para que la plataforma cargue un monto determinado cada vez que se alcance un monto mínimo. Podremos personalizar nuestras notificaciones al consumir estos créditos cargados.
 
 **Fuentes:**
 - https://www.twilio.com/en-us/whatsapp/pricing
@@ -82,12 +81,15 @@ Para que seamos capaces de configurar una cuenta de whatsapp asociada a un núme
 El producto de esta configuración será un número de teléfono asociado a una nueva cuenta de Whatsapp Business, que podrá personalizar y servirá como canal de comunicación para sus clientes.
 
 Recuerde que Twilio hace uso de la API de Whatsapp Meta, por lo que también será posible visualizar el número configurado desde la plataforma de Business Meta, el cual será gestionado a través de Twilio.
-
-![image](https://github.com/user-attachments/assets/3c1b2955-e265-46b3-a1a2-4571d009af7c)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3c1b2955-e265-46b3-a1a2-4571d009af7c" />
+</p>
 
 **Fuentes:**
 - https://www.twilio.com/docs/whatsapp/self-sign-up
 
 ## 3.2 Creación de WhatsApp Messaging Service
+
+
 ## 3.3 Integración de Webhook
 ## 3.4 Personalización de foto de perfil e información de WhatsApp
