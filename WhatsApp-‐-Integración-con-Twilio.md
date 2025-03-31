@@ -25,5 +25,5 @@ Para el caso de un bot conversacional a través de Twilio, el precio aplicado se
 También es recomendado activar una característica de auto-recharge para que la plataforma cargue un monto determinado cada vez que se alcance un monto mínimo. Podremos personalizar nuestras notificaciones al consumir estos créditos cargados.
 
 **Fuentes:**
-https://www.twilio.com/en-us/whatsapp/pricing
-https://help.twilio.com/articles/223135607-How-do-I-set-an-automatic-payment-recharge-trigger-
+- https://www.twilio.com/en-us/whatsapp/pricing
+- https://help.twilio.com/articles/223135607-How-do-I-set-an-automatic-payment-recharge-trigger-
