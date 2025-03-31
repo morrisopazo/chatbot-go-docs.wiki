@@ -12,7 +12,9 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
   <img src="https://github.com/user-attachments/assets/4e5832e1-8410-4b90-a7d9-4d65af151a66" />
 </p>
 
-# 2 Creación de Portfolio Empresarial
+# 2 Creación de Página de Facebook
+
+# 3 Creación de Portfolio Empresarial
 1. Diríjase al siguiente link [meta.business/overview](https://business.facebook.com/overview/)
 2. Se solicitará iniciar sesión con una cuenta personal de Facebook.
 3. Ingrese el nombre del negocio, nombre de la persona y correo del negocio.
@@ -24,7 +26,7 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
   <img src="https://github.com/user-attachments/assets/61c43f93-a512-4eef-9036-fc39a453f61a" />
 </p>
 
-# 3 Creación de Aplicación en Developers Meta
+# 4 Creación de Aplicación en Developers Meta
 1. Dirigirse a [meta.developers/apps](https://developers.facebook.com/apps/) habiendo iniciado sesión con Meta o Facebook.
 2. Pedirá rellenar información personal y confirmación de la cuenta mediante correo electrónico.
 3. En la pantalla principal, presionar el botón “Crear Aplicación”
@@ -52,8 +54,8 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
   <img src="https://github.com/user-attachments/assets/70aa56c0-1d70-4706-b699-208cbea45161" />
 </p>
 
-# 4 Verificación de Portfolio Comercial
-## 4.1 Invitar Administradores de Portfolio
+# 5 Verificación de Portfolio Comercial
+## 5.1 Invitar Administradores de Portfolio
 1. Diríjase a [meta.business/business-users](https://business.facebook.com/latest/settings/business_users/)
 2. Elija el botón **Invitar a personas**
 3. Se abrirá un cuadro de diálogo, ingrese el correo electrónico de la persona (debe estar asociado a una cuenta de Facebook)
@@ -69,4 +71,4 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
   <img src="https://github.com/user-attachments/assets/71525965-ad32-463d-87b7-a4b7789b0a26" />
 </p>
 
-## 4.2 Verificación de Portfolio
+## 5.2 Verificación de Portfolio
