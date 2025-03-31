@@ -23,11 +23,11 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 
 ## Integraciones
 ### WhatsApp
-[Verificación Portfolio Meta] 
+[Integración con Meta]()
 
-[Integración con Meta]
+[Integración con Twilio]()
 
-[Integración con Twilio]
+[Verificación Portfolio Meta](https://github.com/morrisopazo/chatbot-go-docs/wiki/WhatsApp-%E2%80%90-Verificaci%C3%B3n-Portfolio-Meta)
 
 ## Extras
 [Preguntas Frecuentes](https://github.com/morrisopazo/chatbot-go-docs/wiki/Preguntas-Frecuentes)
