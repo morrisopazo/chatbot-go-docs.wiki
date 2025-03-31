@@ -3,8 +3,8 @@
 ChatBot Go! se instala con un conjunto de imágenes predeterminadas que pertenecientes al propio producto. Estas imágenes están contenidas en un archivo comprimido denominado [go-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.us-east-1.amazonaws.com/web-media-custom/go-web-custom.zip). Este archivo sirve como referencia para conocer el tamaño, nombre y extensión de las imágenes.
 
 # 4.2 Pasos para Personalizar Imágenes y Colores
-1. **Descarga del Archivo**: Descargue el archivo comprimido [go-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.us-east-1.amazonaws.com/web-media-custom/go-web-custom.zip), será necesario haber iniciado sesión en una cuenta AWS.
-2. **Descompresión del Archivo**: Descomprima el archivo en su equipo local para acceder a la estructura de referencia, aquí encontrará tanto archivos de imágenes .png como colores de la aplicación en formato .css, vea la siguiente captura:
+1. Descargue el archivo comprimido desde el siguiente link [go-media-custom.zip](https://mo-chat-go-artifacts-905418032146.s3.us-east-1.amazonaws.com/web-media-custom/go-web-custom.zip).
+2. Descomprima el archivo en su equipo local para acceder a la estructura de referencia, aquí encontrará tanto archivos de imágenes .png como colores de la aplicación en formato .css, vea la siguiente captura:
 <p align="center">
   <img src="https://github.com/morrisopazo/chatbot-go-docs/blob/main/assets/media_structure.png" />
 </p>
