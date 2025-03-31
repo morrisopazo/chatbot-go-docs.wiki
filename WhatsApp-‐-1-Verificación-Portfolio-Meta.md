@@ -14,7 +14,6 @@
 6. En la pantalla de Tipo de Aplicación seleccionaremos Negocios
 7. Nombramos nuestra aplicación
 8. La aplicación creada se verá de la siguiente manera desde la pantalla de **/apps**
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/50942129-4435-425e-98c1-58c5ecfd5dba" />
 </p>
