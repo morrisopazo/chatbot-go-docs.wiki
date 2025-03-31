@@ -27,7 +27,7 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 
 [2 Integración con Meta](https://github.com/morrisopazo/chatbot-go-docs/wiki/WhatsApp-%E2%80%90-2-Integraci%C3%B3n-con-Meta)
 
-[3 Integración con Twilio]()
+[3 Integración con Twilio](https://github.com/morrisopazo/chatbot-go-docs/wiki/WhatsApp-%E2%80%90-3-Integraci%C3%B3n-con-Twilio)
 
 ## Extras
 [Preguntas Frecuentes](https://github.com/morrisopazo/chatbot-go-docs/wiki/Preguntas-Frecuentes)
