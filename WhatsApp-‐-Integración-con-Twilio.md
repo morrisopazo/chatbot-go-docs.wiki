@@ -42,10 +42,10 @@ Para ser capaces de acceder a las funcionalidades completas de Twilio, será nec
 1. Ingrese a su cuenta de Twilio
 2. En la parte superior izquierda verá los créditos que tiene disponibles, y asu lado, el botón “Upgrade”
 3. Este proceso solicitará la siguiente información:
-    a. ID de persona (licencia de manejo, pasaporte, visa o identificación nacional).
-    b. Información acerca de la empresa / persona individual: país, ciudad, dirección, código postal, nombre, número identificador de la empresa, página web, rubro.
-    c. Información de taxes si aplica.
-    d. Medio de pago para abonar a la cuenta.
+    1. ID de persona (licencia de manejo, pasaporte, visa o identificación nacional).
+    2. Información acerca de la empresa / persona individual: país, ciudad, dirección, código postal, nombre, número identificador de la empresa, página web, rubro.
+    3. Información de taxes si aplica.
+    4. Medio de pago para abonar a la cuenta.
 4. Complete los pasos requeridos, recuerde que necesita una webcam para tomar foto de su ID.
 5. Complete la información del negocio
 6. Elija el monto a abonar en la cuenta, el mínimo es $20 y un máximo de $2,000
