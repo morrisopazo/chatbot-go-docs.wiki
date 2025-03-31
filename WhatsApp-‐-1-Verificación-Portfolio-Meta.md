@@ -3,7 +3,7 @@
 2. Seleccione la opción Crear Cuenta
 3. Rellene con los datos que se solicitan y presione crear
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a1eb1aff-218c-44fc-97b1-53e2912b3191" />
+  <img src="https://github.com/user-attachments/assets/61c43f93-a512-4eef-9036-fc39a453f61a" />
 </p>
 
 # 1.3 Creación de Aplicación en Developers Meta
