@@ -6,4 +6,4 @@ Cualquier funcionalidad no contemplada en este documento **será considerado un 
 - Integración de la aplicación con CRMs externos
 - Integración de la aplicación con plataformas como Teams, Zendesk, etc.
 
-Consultar con el equipo de Morris & Opazo para la recepción de cualquier requerimiento adicional.
+Consultar con el equipo de **Morris & Opazo** para la recepción de cualquier requerimiento adicional.
