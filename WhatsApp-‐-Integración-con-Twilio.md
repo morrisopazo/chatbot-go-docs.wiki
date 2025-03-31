@@ -59,7 +59,7 @@ Para ser capaces de acceder a las funcionalidades completas de Twilio, será nec
 # 3 Configuración Twilio + Whatsapp
 ## 3.1 Creación de WhatsApp Sender
 Para que seamos capaces de configurar una cuenta de whatsapp asociada a un número de teléfono propio desde Twilio es necesario crear un Whatsapp Sender. Siga estos pasos:
-1. En la plataforma de Twilio, en el menú lateral izquierdo, diríjase a la opción Messaging > Senders > WhatsApp senders.
+1. En la plataforma de Twilio, en el menú lateral izquierdo, diríjase a la opción **Messaging > Senders > WhatsApp senders**.
 2. Elija la opción para registrar un número propio, también puede registrar un número de teléfono adquirido en la plataforma de Twilio.
 3. A partir de este punto se le solicitará vincular su cuenta de meta, deberá seleccionar el portfolio comercial configurado en la plataforma de Meta.
 4. Agregue el número de whatsapp que se utilizará con la cuenta de Whatsapp Business, se pedirá verificar este mediante una llamada telefónica o mensaje de texto.
@@ -70,7 +70,7 @@ Para que seamos capaces de configurar una cuenta de whatsapp asociada a un núme
   <img src="https://github.com/user-attachments/assets/b0066848-af4d-4fdf-86b0-ba59c27d1eca" />
 </p>
 5. Finalmente, se podrán configurar webhooks, información de la cuenta de whatsapp y foto de perfil de la cuenta desde esta plataforma.
-6. El estado del Whatsapp Sender configurado se mostrará como pendiente hasta que la plataforma de Meta pueda verificar del todo este número.
+6. El estado del **Whatsapp Sender** configurado se mostrará como pendiente hasta que la plataforma de Meta pueda verificar del todo este número.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ce49c3d7-b951-4387-995f-8672e95a4bdb" />
 </p>
@@ -80,7 +80,7 @@ Para que seamos capaces de configurar una cuenta de whatsapp asociada a un núme
 
 El producto de esta configuración será un número de teléfono asociado a una nueva cuenta de Whatsapp Business, que podrá personalizar y servirá como canal de comunicación para sus clientes.
 
-Recuerde que Twilio hace uso de la API de Whatsapp Meta, por lo que también será posible visualizar el número configurado desde la plataforma de Business Meta, el cual será gestionado a través de Twilio.
+Recuerde que Twilio hace uso de la API de **Whatsapp Meta**, por lo que también será posible visualizar el número configurado desde la plataforma de **Business Meta**, el cual será gestionado a través de Twilio.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3c1b2955-e265-46b3-a1a2-4571d009af7c" />
 </p>
