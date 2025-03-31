@@ -129,3 +129,20 @@ Cada uno de estos con atributos detallados de lo solicitado, además de acceso a
 </p>
 
 ## 3.4 Personalización de foto de perfil e información de WhatsApp
+1. Nuevamente diríjase a Messaging > Senders > WhatsApp senders.
+2. Seleccione el Whatsapp sender configurado en pasos anteriores, se mostrará una ventana de configuración.
+3. Baje hasta el final de esta pantalla, aquí podrá, de forma sencilla, modificar los datos de la cuenta de Whatsapp configurada.
+4. La información que puede actualizar es la siguiente:
+    1. Foto de perfil - formatos JPG o PNG y mayor a 640x640 pixeles.
+    2. Dirección de la empresa
+    3. URL de sitio web de la empresa
+    4. Descripción de la empresa
+    5. Rubro / Vertical
+    6. Mensaje / estado de la cuenta de whatsapp
+5. Recuerde que el nombre de la empresa / nombre de la cuenta no podrá ser modificado debido a que este debe ser exactamente igual al nombre real de la empresa.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/550f6f67-81b5-4295-a740-b9e130b05e86" />
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b746df98-1517-4688-9916-3b3447c41c0a" />
+</p>
