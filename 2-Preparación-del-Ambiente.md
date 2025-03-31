@@ -81,4 +81,4 @@ Asegúrese de que hay disponibilidad suficiente para los recursos necesarios en 
 # 2.4 Actividad en Cuentas Nuevas de AWS
 Para cuentas nuevas de AWS es necesario generar operaciones que demuestren que la cuenta está activa, este proceso es previo a la compra de dominios, para evitar el bloqueo en esta adquisición.
 
-Para poder demostrar que la cuenta está activa, será necesario levantar un servidor, una instancia EC2, del tipo **t2.small**. Esto deberá hacerse el suficiente tiempo para generar un gasto mínimo en la cuenta (apróx. 15 min).
+Para poder demostrar que la cuenta está activa, será necesario levantar un servidor, una instancia EC2, del tipo **t2.micro**. Esto deberá hacerse el suficiente tiempo para generar un gasto mínimo en la cuenta (apróx. 15 min).
