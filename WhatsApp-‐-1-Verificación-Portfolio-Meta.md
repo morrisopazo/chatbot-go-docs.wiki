@@ -5,6 +5,9 @@ Debido a que Meta busca que todos los perfiles de la plataforma sean identificab
 3. **Portfolio Comercial:** habilita herramientas centradas en negocios, requiere estar asociado a un perfil personal y una página de Facebook. Además, para usarlo a nivel producto se requerirá pasar por un proceso de **verificación** en el cual se solicitará información real de la empresa.
 
 En conclusión, para pasar por este proceso es necesario contar con estos tres componentes, asegurando la suficiente actividad en ellos y la integridad de la información especificada.
+> ### Importante
+> Para no tener ningún problema con la verificación de portfolio, debemos asegurarnos que la información (nombre legal, dirección, página web, teléfono de contacto, etc.) de la **Página de Facebook** y del **Portfolio Comercial** son iguales. 
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4e5832e1-8410-4b90-a7d9-4d65af151a66" />
 </p>
