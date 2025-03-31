@@ -86,3 +86,31 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
 </p>
 
 ## 5.2 Verificación de Portfolio
+1. Dirigirse a [meta.business/business-info](https://business.facebook.com/latest/settings/business_info)
+2. Es muy importante verificar que la información especificada en el portfolio es la misma que en la página de Facebook. De lo contrario, se corre el riesgo que el equipo de Meta rechace la solicitud de verificación.
+3. Observará que se muestra un botón naranja con la etiqueta **No Verificado**, presione el botón **Ver Detalles** para comenzar la verificación de Portfolio
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e1f0573f-ff9c-4dcc-98f4-7897c9e1f96c" />
+</p>
+
+4. Esto lo redirigirá a la siguiente vista, presione el botón para **comenzar** o **continuar** el proceso de verificación de portfolio.
+5. Tenga en cuenta que Meta solicitará la siguiente información:
+    1. Nombre, dirección, número de teléfono, correo electrónico y sitio web del negocio.
+    2. Método de contacto para confirmar la conexión de la persona con el negocio.
+    3. Documentos para verificar el negocio: certificado de constitución, estatutos, registro o licencia de negocio, documento fiscal del negocio, extracto bancario del negocio o factura de servicios públicos.
+6. Complete el proceso de verificación con la información indicada a lo largo de este instructivo.
+
+> ### Nota
+> Es necesario que antes de comenzar el proceso, cuente con una app creada en la consola de desarrolladores, para justificar la necesidad de esta verificación.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/207bcf03-5fae-4db5-bae6-fa3af1731624" />
+</p>
+
+7. Una vez realizada la solicitud, el estado del portfolio pasará a **en revisión**, este proceso puede tomar entre 2 y 15 días.
+8. Finalmente, se confirmará mediante correo la verificación del portfolio y podrá visualizar el tick de **verificado** en la información de la empresa.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bed3b223-e83b-4906-98e9-85a2285097ac" />
+</p>
