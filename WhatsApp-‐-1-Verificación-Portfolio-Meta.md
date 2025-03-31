@@ -47,3 +47,5 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
 <p align="center">
   <img src="https://github.com/user-attachments/assets/70aa56c0-1d70-4706-b699-208cbea45161" />
 </p>
+
+# 4 Verificación de Portfolio Comercial
