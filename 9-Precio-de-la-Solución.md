@@ -1,11 +1,11 @@
 # 9 Precio de la Solución
 ## 9.1 Arquitectura de la solución
+![ARCHITECTURE drawio](https://github.com/user-attachments/assets/6bb9343f-0943-4c0f-a4c1-6b81334122eb)
 
 ## 9.2 Sobre el precio de la solución
 El precio de esta solución se divide en costos **fijos** y **variables**:
 - Los costos **fijos** se estiman en **$420** mensuales, estos dependen mayormente de las instancias EC2 y RDS utilizadas.
-- Los costos **variables** se estiman entre $20 a $80 dependiendo del uso de los modelos GenAI, utilizaciónm del chatbot y documentos cargados.
-![ARCHITECTURE drawio](https://github.com/user-attachments/assets/6bb9343f-0943-4c0f-a4c1-6b81334122eb)
+- Los costos **variables** se estiman entre $20 a $80 dependiendo del uso de los modelos GenAI, utilización del chatbot y documentos cargados.
 
 ## 9.3 Pausar la aplicación para ahorrar costos
 Actualmente, ChatBot Go! no cuenta con una característica para pausar los servicios asociados de forma interactiva. Si usted aún desea pausar estos servicios, tendrá que hacerlo de forma manual, recuerde que esto es bajo su responsabilidad. A continuación se detallan los pasos:
