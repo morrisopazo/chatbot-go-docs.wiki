@@ -68,3 +68,4 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
 <p align="center">
   <img src="https://github.com/user-attachments/assets/71525965-ad32-463d-87b7-a4b7789b0a26" />
 </p>
+## 4.2 Verificación de Portfolio
