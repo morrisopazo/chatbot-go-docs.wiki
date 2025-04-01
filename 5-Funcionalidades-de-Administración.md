@@ -29,7 +29,7 @@
 2. Seleccione la opción **"Administración de Usuarios"**.
 3. Se encontrará en la pestaña **"Crear Usuarios"**, ingrese los datos requeridos.
 
-> ### Nota
+> #### Nota
 > - La primera vez que el nuevo usuario inicie sesión con las credenciales asignadas, se le solicitará cambiar esta contraseña antes de poder hacer uso de la aplicación
 
 <p align="center">
@@ -53,7 +53,7 @@ Esta opción además de tener funciones informativas del estado de la aplicació
   <img src="https://github.com/morrisopazo/chatbot-go-docs/blob/main/assets/go_status_menu_ESP.png" />
 </p>
 
-> ### Nota
+> #### Nota
 > - Cuando envíe un correo electrónico a chatbotgo@morrisopazo.com, además de detallar el problema con la mayor precisión posible, le pedimos que adjunte dicha captura de pantalla.
 
 # 5.4 Menú de WhatsApp
@@ -67,7 +67,7 @@ Esta opción además de tener funciones informativas del estado de la aplicació
   <img src="https://github.com/morrisopazo/chatbot-go-docs/blob/main/assets/go_wsp_menu_ESP.png" />
 </p>
 
-> ### Nota
+> #### Nota
 > - Esta funcionalidad solo permite vincular un número a la vez.
 > - El flujo conversacional por medio de WhatsApp será igual al flujo de un usuario guest en la aplicación.
 > - Esta funcionalidad no incluye una opción para llenado de formularios o intervención humana programada.
@@ -81,7 +81,7 @@ Esta opción además de tener funciones informativas del estado de la aplicació
 5. Presione el botón **"Subir Archivos"**.
 6. Espere unos segundos para finalmente observar el archivo subido e interactuar con él.
 
-> ### Nota
+> #### Nota
 > - El tiempo de procesamiento de cada documento dependerá del tamaño de este. Espere unos segundos antes de poder recargar la página y visualizar su documento completamente cargado.
 > - Si una colección no contiene documentos, se borrará automáticamente al cerrar el menú.
 
