@@ -65,3 +65,17 @@ Observe que necesita modificar el parámetro **VERSION** para que la app detecte
 <p align="center">
   <img src="https://github.com/user-attachments/assets/f90281ec-2548-4965-be0a-1217fba6700a" />
 </p>
+
+# 4 Puesta en Productivo
+## 4.1 Registro de Números
+Debe contar con un número de tu propiedad, con código de país /área y con acceso a llamadas y SMS.
+
+> #### Importante
+> El número que elegirá para usar no debe contar con una cuenta vinculada de WhatsApp o WhatsApp Business, deberá eliminar estas cuentas si desea configurar este número con los pasos siguientes.
+
+> #### Importante
+> El portfolio de la empresa debe ser un negocio verificado para evitar errores de registro de nuevos números.
+
+## 4.2 Activar Nuevo Número
+
+# 5 Token Permanente
