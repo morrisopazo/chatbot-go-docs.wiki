@@ -140,9 +140,12 @@ Cada uno de estos con atributos detallados de lo solicitado, además de acceso a
     5. Rubro / Vertical
     6. Mensaje / estado de la cuenta de whatsapp
 5. Recuerde que el nombre de la empresa / nombre de la cuenta no podrá ser modificado debido a que este debe ser exactamente igual al nombre real de la empresa.
+![w123(1)](https://github.com/user-attachments/assets/8bf0ef3c-37ae-4db3-ba71-d39a896a5a65)
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/550f6f67-81b5-4295-a740-b9e130b05e86" />
 </p>
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/b746df98-1517-4688-9916-3b3447c41c0a" />
 </p>
