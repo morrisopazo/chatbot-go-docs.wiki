@@ -7,10 +7,10 @@ Debido a que Meta busca que todos los perfiles de la plataforma sean identificab
 En conclusión, para pasar por este proceso es necesario contar con estos tres componentes, asegurando la suficiente actividad en ellos y la integridad de la información especificada.
 
 > ### Nota
-> Cualquier proceso de creación de una cuenta nueva de Facebook no está considerada en los siguientes pasos, se debe utilizar un perfil personal activo.
-
-> ### Nota
 > Para no tener ningún problema con la verificación de portfolio, debemos asegurarnos que la información (nombre legal, dirección, página web, teléfono de contacto, etc.) de la **Página de Facebook** y del **Portfolio Comercial** son iguales. 
+
+> ### Importante
+> Cualquier proceso de creación de una cuenta nueva de Facebook no está considerada en los siguientes pasos, se debe utilizar un perfil personal activo.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4e5832e1-8410-4b90-a7d9-4d65af151a66" />
