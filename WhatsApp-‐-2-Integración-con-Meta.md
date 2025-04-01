@@ -73,8 +73,37 @@ Debe contar con un número de tu propiedad, con código de país /área y con ac
 > #### Importante
 > El número que elegirá para usar no debe contar con una cuenta vinculada de WhatsApp o WhatsApp Business, deberá eliminar estas cuentas si desea configurar este número con los pasos siguientes.
 
-> #### Importante
-> El portfolio de la empresa debe ser un negocio verificado para evitar errores de registro de nuevos números.
+1. Dirigirse a [meta.developers/apps](https://developers.facebook.com/apps/), seleccione la app que configuró.
+2. En el menú de la izquierda seleccione **WhatsApp > Configuración de API**
+3. Baje hasta el final de la página, en el Paso 5 haga clic en el botón **Agregar número de teléfono.**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/195fea51-d0ee-483b-9ab2-8056d21c8f36" />
+</p>
+
+4. Siga las instrucciones de la ventana para configurar el número de teléfono con los datos de su empresa.
+5. Se solicitará la verificación del número, puede recibir el código generado mediante mensaje de texto o llamada.
+6. Ingrese el código obtenido y complete el registro de su número
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c4fc443b-9072-4071-8351-ddb85b205179" />
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3c920840-c6d4-47d8-aca7-80cc0a261440" />
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/323a01de-b4f7-4759-a75a-3b316067ae7c" />
+</p>
+
+7. Observará que el número que acaba de incluir muestra el estado de “Pendiente”, será necesario **verificar** el número agregado.
+8. Haga clic sobre el número registrado y diríjase a la pestaña **Perfil**. Aquí podrá modificar el nombre que aparecerá como contacto, pronto le llegará un correo indicando que el nombre fue aprobado.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/23c3d49f-18b3-4394-ae97-85b8157b372c" />
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9113068e-a970-483b-89eb-521ea51a5bdc" />
+</p>
 
 ## 4.2 Activar Nuevo Número
 
