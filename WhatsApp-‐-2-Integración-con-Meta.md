@@ -27,5 +27,41 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/817ee89f-c252-4963-b729-e7cbd6c1aeaf" />
 </p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/004b2302-d400-46b8-a918-d704e8839f5e" />
+</p>
 
 # 3 Datos para SecretsManager
+1. Para completar la integración de Whatsapp con Meta necesitará configurar los siguientes datos:
+    a. **APP_ID**: identificador de la aplicación
+    b. **APP_SECRET**: clave secreta de la aplicación
+    c. **META_TOKEN**: token de acceso de meta (permanente o temporal)
+    d. **VERIFY_TOKEN**: token de verificación al inscribir un usuario
+    e. **VERSION**: un flag para activar el bot en la cuenta, deberá introducir un número distinto.
+
+2. Para obtener los datos **APP_ID** y **APP_SECRET**, diríjase a la siguiente pantalla, deberá ingresar su contraseña de Facebook para mostrar la clave secreta.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/41a4af52-c510-4159-a535-a17abe32f61e" />
+</p>
+
+3. Ahora diríjase a la pantalla de configuración de API, aquí presione el botón **Generar un Token** y siga los pasos indicados para hacerlo. Este valor nos servirá para el campo **META_TOKEN**.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e62af66f-0f90-4407-ae05-32b6a1430e4b" />
+</p>
+
+4. Diríjase al servicio de **AWS/Secretsmanager** y actualice los valores almacenados en los secretos de **chat/integration-meta** como se muestra a continuación.
+Observe que necesita modificar el parámetro **VERSION** para que la app detecte el cambio. También, el parámetro **VERIFY_TOKEN** debe ser generado por el usuario, un valor aleatorio basta, por ejemplo: *META_1234ASDFG*.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4f3db013-53bb-4b51-89e1-d3778a93749c" />
+</p>
+
+5. De ser necesario, haga un “Force Deployment” al servicio the integration-meta en ECS. Y espere hasta que el servicio esté operativo.
+6. Finalmente diríjase a la pantalla Configuración de Webhook, introduzca aquí el VERIFY_TOKEN que creó y la url de meta de la siguiente forma: https://api.example-domain.com/meta/webhook.
+7. Si por alguna razón esta verificación falla, revise que el servicio de Meta está activo en ECS y Healthy, de ser ese el caso, espere un momento y vuelva a intentarlo.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f90281ec-2548-4965-be0a-1217fba6700a" />
+</p>
