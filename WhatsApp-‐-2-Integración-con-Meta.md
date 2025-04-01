@@ -106,5 +106,41 @@ Debe contar con un número de tu propiedad, con código de país /área y con ac
 </p>
 
 ## 4.2 Activar Nuevo Número
+El proceso de activación, o registro, de un número fue realizado siguiendo las siguientes instrucciones oficiales [meta.docs/cloud-api/whatsapp-activation](https://developers.facebook.com/docs/whatsapp/cloud-api/reference/registration).
+
+1. Para activar el número debemos dirigirnos a la consola de desarrollador desde [meta.developers/apps](https://developers.facebook.com/apps/). 
+2. Diríjase a **Configuración de la app > Básica**,  encontrará los detalles de la aplicación. Aquí, incluya el link directo a los términos y condiciones de su empresa, finalmente presione el botón de **Guardar Cambios**.
+3. Ahora haga clic en el botón superior para activar el modo en productivo de la app.
+4. Ahora deberá realizar una solicitud POST, incluyendo el token temporal generado en la consola [meta.developers/apps](https://developers.facebook.com/apps/) y el número de teléfono de prueba. Puede obtener la UR y el token de acceso desde la consola de Meta.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/be5b6b4b-ca3d-4eb7-814e-b1db1ac8d6dc" />
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/462fa06f-0727-4de3-b894-485db6a17259" />
+</p>
+
+5. Estructure su solicitud POST de la siguiente forma:
+```
+curl -i -X POST https://graph.facebook.com/v21.0/<generated-id>/messages \
+-H 'Authorization: Bearer <access-token>' \
+-H 'Content-Type: application/json' \
+-d '{ 
+   "messaging_product": "whatsapp", 
+   "to": "<your-phone-number>",
+   "type": "text", 
+   "text": {
+         "body": "Hello world"
+    } 
+}'
+```
+6. Finalmente, observará en la consola [meta.business/whatsapp-manager/phone-numbers](https://business.facebook.com/latest/whatsapp_manager/phone_numbers) que el número fue aprobado, además, su cuenta de whatsapp habrá sido activada.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e62c6fea-b2f6-4cc0-8032-063ccab17d2e" />
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b578cb19-7d78-448c-bff1-e71b07b03008" />
+</p>
 
 # 5 Token Permanente
