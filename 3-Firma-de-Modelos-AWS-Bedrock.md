@@ -17,5 +17,5 @@ Para comenzar con la firma de modelos en Bedrock, siga estos pasos:
   <img src="https://github.com/morrisopazo/chatbot-go-docs/blob/main/assets/bdr_model_form.png" />
 </p>
 
-> ### Nota
+> #### Nota
 > - Si encuentra un error que impide la firma de los modelos seleccionados, es posible que se deba a que la cuenta es nueva y no tiene historial de gastos. En este caso, asegúrese de activar una instancia EC2 **t2.micro** durante 15 minutos y vuelva a intentarlo.
