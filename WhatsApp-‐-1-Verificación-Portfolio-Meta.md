@@ -44,7 +44,7 @@ En conclusión, para pasar por este proceso es necesario contar con estos tres c
   <img src="https://github.com/user-attachments/assets/61c43f93-a512-4eef-9036-fc39a453f61a" />
 </p>
 
-# 4 Creación de Aplicación en Developers Meta
+# 4 Creación de App en Developers Meta
 1. Dirigirse a [meta.developers/apps](https://developers.facebook.com/apps/) habiendo iniciado sesión con Meta o Facebook.
 2. Pedirá rellenar información personal y confirmación de la cuenta mediante correo electrónico.
 3. En la pantalla principal, presionar el botón “Crear Aplicación”
