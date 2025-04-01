@@ -144,3 +144,48 @@ curl -i -X POST https://graph.facebook.com/v21.0/<generated-id>/messages \
 </p>
 
 # 5 Token Permanente
+1. Dirigirse a la consola de [meta.business/whatsapp-manager](https://business.facebook.com/latest/whatsapp_manager/), en el menú de la izquierda inferior presionar la opción de **Configuración/Personas**.
+2. Aquí podrá invitar a los desarrolladores para que ejecuten la integración con Facebook Meta.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ff9dc6ce-c937-4a0c-90c8-2cf84f93f95c" />
+</p>
+
+3. A continuación diríjase a **usuarios del sistema**. Aquí cree un usuario del sistema, asigne un rol de **Admin** al usuario.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0719de98-f8a3-401a-bdc5-c4b641c96796" />
+</p>
+
+4. Haga clic en los tres puntos del usuario de sistema, y seleccione **Asignar Activos**.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bba9507d-d5f0-42f8-a9d6-dc98acef76a0" />
+</p>
+
+5. Dentro del menú de **Asignar Activos**, elija la aplicación creada para la integración de WhatsApp y presione el botón de confirmación.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/527be222-5d5c-42e6-8c25-06cb193f6316" />
+</p>
+
+6. Selecciona el usuario del sistema en el botón **Detalles**, aquí presiona el botón **Generar Token** y sigue los pasos.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1d3860eb-e0e4-4735-98f7-4a53ef437c35" />
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/eb2ef6e5-2e22-4e89-86d8-c51faadedf03" />
+</p>
+
+7. Asigna el permiso **whatsapp_business_messaging** al token que se generará.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8cd39840-0703-414b-bc01-8c95887eebdd" />
+</p>
+
+8. Finalmente, copie el token e insértelo en el campo **META_TOKEN** en el servicio de SecretsManger.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/74f6e3fa-c503-46b7-958d-e22483cfc128" />
+</p>
