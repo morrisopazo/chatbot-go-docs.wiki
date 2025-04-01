@@ -6,7 +6,7 @@ Debido a que Meta busca que todos los perfiles de la plataforma sean identificab
 
 En conclusión, para pasar por este proceso es necesario contar con estos tres componentes, asegurando la suficiente actividad en ellos y la integridad de la información especificada.
 
-> ### Importante.
+> ### Nota
 > Cualquier proceso de creación de una cuenta nueva de Facebook no está considerada en los siguientes pasos, se debe utilizar un perfil personal activo.
 
 > ### Nota
