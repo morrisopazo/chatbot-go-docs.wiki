@@ -24,4 +24,8 @@
 1. Dirigirse, en el mismo menú de **WhatsApp/Configuración**, agregar la suscripción a **messages** como se muestra a continuación.
 2. Finalmente, debe agregar un número en la sección **Para**, con el fin de probar el servicio de mensajería de **WhatsApp** con este usuario.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/817ee89f-c252-4963-b729-e7cbd6c1aeaf" />
+</p>
+
 # 3 Datos para SecretsManager
