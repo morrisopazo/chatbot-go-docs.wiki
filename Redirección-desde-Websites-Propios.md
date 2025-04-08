@@ -17,7 +17,7 @@ Para incluir en link en una imagen:
 </a>
 ```
 
-> **Nota.**  
+> **Nota**  
 > Recuerde que debe tener acceso como administrador a dichas páginas o aplicaciones para poder modificarlas e incluir el enlace.
 
 # 2 Ejemplo
