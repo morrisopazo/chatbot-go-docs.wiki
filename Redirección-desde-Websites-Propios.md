@@ -17,7 +17,8 @@ Para incluir en link en una imagen:
 </a>
 ```
 
-> **Nota.** Recuerde que debe tener acceso como administrador a dichas páginas o aplicaciones para poder modificarlas e incluir el enlace.
+> **Nota.**  
+> Recuerde que debe tener acceso como administrador a dichas páginas o aplicaciones para poder modificarlas e incluir el enlace.
 
 # 2 Ejemplo
 <a href="https://go.morrisopazo-datascience.com" style="font-family:arial;font-decorarion:none !Important; color:#000000;" target="_blank">
