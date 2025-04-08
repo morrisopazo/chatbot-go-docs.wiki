@@ -42,7 +42,7 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 [Widget ‐ Personalización de Estilos](https://github.com/morrisopazo/chatbot-go-docs/wiki/Widget-%E2%80%90-Personalizaci%C3%B3n-de-Estilos)
 
 # Asistente Lumin Bot
-Para obtener una experiencia interactiva de nuestro producto, sugerimos ingresar a [Lumin](https://go.morrisopazo-datascience.com/). Este será capaz de responder sobre las capacidades de **ChatBot Go!**, descritas en esta documentación
+Para obtener una experiencia interactiva de nuestro producto, sugerimos ingresar a [Lumin](https://go.morrisopazo-datascience.com/). Este será capaz de responder sobre las capacidades de **ChatBot Go!**, descritas en esta misma documentación.
 
 ![Go-Morris-Opazo-2](https://github.com/user-attachments/assets/ca93e4f1-3bbb-4b55-91b4-47bb95970eb5)
 
