@@ -1,5 +1,5 @@
 Para la adquisición de dominio/subdominio donde se alojará ChatBot Go!, es requisito que este sea gestionado desde la consola AWS utilizando el servicio de [AWS Route 53](https://us-east-1.console.aws.amazon.com/route53/v2/home?region=us-east-1#Home). A continuación, se detallan los distintos escenarios para configurar el dominio de ChatBot Go!
-> #### Nota
+> **Nota**  
 > Si usted ya cuenta con un dominio gestionado en la consola de AWS no es necesario realizar una nueva compra, ya que ChatBot Go! será desplegado utilizando un nuevo subdominio a partir de este.
 
 Para tener una orientación general del proceso de adquisición de dominios y los distintos escenarios que se pueden presentar, observe el siguiente diagrama de flujo con detenimiento:
@@ -40,7 +40,7 @@ Para tener una orientación general del proceso de adquisición de dominios y lo
 # 1.2 Configuración de Dominio Adquirido en otro Proveedor
 En el caso de que usted cuente con un dominio ya adquirido por otros proveedores de dominio (GoDaddy, Hostinger, etc.) podremos configurar un **subdominio** en su cuenta de AWS.
 
-> #### Nota
+> **Nota**  
 > Si el **proveedor de dominio externo no es apto** según la evaluación de nuestros técnicos, tendrá que seguir las instrucciones del anterior punto para comprar un nuevo dominio en AWS.
 
 ## 1.2.1 Inclusión de Registros NS
