@@ -4,7 +4,7 @@ Para llevar a cabo el proceso de despliegue de ChatBot Go!, es indispensable con
 1. **Cuenta SSO (recomendado)**: Utilizando un sistema de Single Sign-On, es la forma de acceso más segura ya que hace uso de credenciales a corto plazo.
 2. **Usuario IAM con Acceso a Consola**: Creando un usuario IAM con acceso a la consola, estas credenciales son de largo plazo y no proponen una medida de seguridad robusta.
 
-> ### Nota
+> **Nota**  
 > - Es esencial que este acceso esté garantizado con suficiente antelación al proceso de despliegue, es importante coordinar con el equipo técnico previamente para determinar quién contará con el acceso a la cuenta.
 
 ## 2.1.1 Creación de Políticas de Acceso Personalizadas
