@@ -29,9 +29,6 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 
 [3 Integración con Twilio](https://github.com/morrisopazo/chatbot-go-docs/wiki/WhatsApp-%E2%80%90-3-Integraci%C3%B3n-con-Twilio)
 
-### Microsoft Teams
-### Otros Agentes
-
 ## Extras
 [Preguntas Frecuentes](https://github.com/morrisopazo/chatbot-go-docs/wiki/Preguntas-Frecuentes)
 
