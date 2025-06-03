@@ -29,6 +29,13 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 
 [7.3 Integración con Twilio](https://github.com/morrisopazo/chatbot-go-docs/wiki/7.3-WhatsApp-%E2%80%90-Integraci%C3%B3n-Twilio)
 
+### Active Directory
+[7.4 Configuración AD On-Premise]
+
+[7.5 Configuración Azure Entra]
+
+[7.6 Configuración Cognito]
+
 ## Extras
 [Preguntas Frecuentes](https://github.com/morrisopazo/chatbot-go-docs/wiki/Preguntas-Frecuentes)
 
