@@ -11,28 +11,28 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 ## Después del Despliegue
 [4 Personalización de la Interfaz](https://github.com/morrisopazo/chatbot-go-docs/wiki/4-Personalizaci%C3%B3n-de-la-Interfaz)
 
-[5 Funcionalidades de Administración](https://github.com/morrisopazo/chatbot-go-docs/wiki/5-Funcionalidades-de-Administraci%C3%B3n)
+[5 Menú de Administración](https://github.com/morrisopazo/chatbot-go-docs/wiki/5-Men%C3%BA-de-Administraci%C3%B3n)
 
 [6 Alcance y Limitaciones de ChatBot Go!](https://github.com/morrisopazo/chatbot-go-docs/wiki/6-Alcance-y-Limitaciones-de-Chatbot-Go!)
 
-[7 Incluir Go! en Websites Propios](https://github.com/morrisopazo/chatbot-go-docs/wiki/7-Incluir-Go!-en-Websites-Propios)
+[7 Integraciones](https://github.com/morrisopazo/chatbot-go-docs/wiki/7-Integraciones)
 
-[8 Casos de Uso Implementados](https://github.com/morrisopazo/chatbot-go-docs/wiki/8-Casos-de-Uso-Implementados)
+[8 Websites Propios](https://github.com/morrisopazo/chatbot-go-docs/wiki/8-Websites-Propios)
 
 [9 Precio de la Solución](https://github.com/morrisopazo/chatbot-go-docs/wiki/9-Precio-de-la-Soluci%C3%B3n)
 
 ## Integraciones
 ### WhatsApp
-[1 Verificación Portfolio Meta](https://github.com/morrisopazo/chatbot-go-docs/wiki/WhatsApp-%E2%80%90-1-Verificaci%C3%B3n-Portfolio-Meta)
+[7.1 Verificación Portfolio Meta](https://github.com/morrisopazo/chatbot-go-docs/wiki/7.1-Whatsapp-%E2%80%90-Verificaci%C3%B3n-Portfolio-Meta)
 
-[2 Integración con Meta](https://github.com/morrisopazo/chatbot-go-docs/wiki/WhatsApp-%E2%80%90-2-Integraci%C3%B3n-con-Meta)
+[7.2 Integración con Meta](https://github.com/morrisopazo/chatbot-go-docs/wiki/7.2-WhatsApp-%E2%80%90-Integraci%C3%B3n-Meta)
 
-[3 Integración con Twilio](https://github.com/morrisopazo/chatbot-go-docs/wiki/WhatsApp-%E2%80%90-3-Integraci%C3%B3n-con-Twilio)
+[7.3 Integración con Twilio](https://github.com/morrisopazo/chatbot-go-docs/wiki/7.3-WhatsApp-%E2%80%90-Integraci%C3%B3n-Twilio)
 
 ## Extras
 [Preguntas Frecuentes](https://github.com/morrisopazo/chatbot-go-docs/wiki/Preguntas-Frecuentes)
 
-[Requerimientos Adicionales](https://github.com/morrisopazo/chatbot-go-docs/wiki/Requerimientos-Adicionales)
+[Redirección desde Websites Propios](https://github.com/morrisopazo/chatbot-go-docs/wiki/Redirecci%C3%B3n-desde-Websites-Propios)
 
 [Widget](https://github.com/morrisopazo/chatbot-go-docs/wiki/Widget)
 
