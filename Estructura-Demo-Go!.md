@@ -25,7 +25,7 @@
 7. Producto 100% documentado.
 
 # Recursos
-[Wiki ChatBot Go!](https://github.com/morrisopazo/chatbot-go-docs/wiki)
-[Documentación APIs](https://docs.chatbot.mdevs.net/)
-[Demo Widget](https://widget.go.morrisopazo-datascience.com/)
+- [Wiki ChatBot Go!](https://github.com/morrisopazo/chatbot-go-docs/wiki)
+- [Documentación APIs](https://docs.chatbot.mdevs.net/)
+- [Demo Widget](https://widget.go.morrisopazo-datascience.com/)
 
