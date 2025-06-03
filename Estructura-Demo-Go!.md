@@ -23,3 +23,9 @@
 5. Instalación multi-lenguaje, disponible en inglés y español actualmente.
 6. Capacidad de elección entre distintos modelos (Claude, Amazon Nova, etc.)
 7. Producto 100% documentado.
+
+# Recursos
+[Wiki ChatBot Go!](https://github.com/morrisopazo/chatbot-go-docs/wiki)
+[Documentación APIs](https://docs.chatbot.mdevs.net/)
+[Demo Widget](https://widget.go.morrisopazo-datascience.com/)
+
