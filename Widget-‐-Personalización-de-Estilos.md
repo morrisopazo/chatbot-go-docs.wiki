@@ -59,7 +59,7 @@ chat-bot {
 | `--button-background`             | Color de fondo del botón de envío.                                                                    | `#05ac3c`                     |
 | `--button-color`                  | Color del texto del botón de envío.                                                                   | `#fff`                        |
 | `--button-radius`                 | Bordes redondeados del botón de envío.                                                                | `4px`                         |
-
+| ``--link-color`                   | Color a los `<a>` que aparece en el mensaje                                                           | `#007BFF`|
 ### Aplicación de Estilos
 
 Defina estas variables en el CSS de su proyecto para adaptar la apariencia del widget **ChatBot GO!**. El navegador aplicará estos valores sobre los estilos predeterminados, permitiendo una personalización visual completa sin modificar el código base del componente.
