@@ -85,6 +85,7 @@ A continuación, se describe el significado de cada atributo que se puede utiliz
 **draggable**: Permite al usuario mover el chatbot por la pantalla si está activado. _(POR REVISAR)_
 
 **collapsible**: Habilita la opción de colapsar y expandir el chatbot.
+**linkifyTimeOut**: Tiempo en milisegundo para verificar que no se ha recibido mas mensajes del Bot, para poder agregar los hipervínculos a las URLs y E-Mails correspondientes.
 ## Personalización Avanzada
 [Personalización del CSS](https://github.com/morrisopazo/chatbot-go-docs/wiki/Widget-%E2%80%90-Personalizaci%C3%B3n-de-Estilos): Puedes cambiar el diseño del widget editando el archivo `ChatBot.css` según sus necesidades.
 
