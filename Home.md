@@ -19,7 +19,7 @@ Bienvenido a la página de la Wiki oficial de documentación de ChatBot Go!
 
 [8 Websites Propios](https://github.com/morrisopazo/chatbot-go-docs/wiki/8-Websites-Propios)
 
-[9 Precio de la Solución](https://github.com/morrisopazo/chatbot-go-docs/wiki/9-Precio-de-la-Soluci%C3%B3n)
+[9 Arquitectura y Precio de la Solución](https://github.com/morrisopazo/chatbot-go-docs/wiki/9-Arquitectura-y-Precio-de-la-Soluci%C3%B3n)
 
 ## Integraciones
 ### WhatsApp
