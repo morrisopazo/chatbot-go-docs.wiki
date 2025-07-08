@@ -1,7 +1,7 @@
-# Wiki del ChatBot Widget component 
+# Wiki ChatBot Widget Component 
 
 ## Introducción
-**ChatBot GO! widget component** es un widget personalizable diseñado para integrarse fácilmente en sistemas web y mejorar la experiencia de usuario. Este componente permite a los desarrolladores y usuarios finales interactuar con funcionalidades de chatbot de manera eficiente y adaptable a distintas necesidades.
+**ChatBot Widget Component:** es un widget personalizable diseñado para integrarse fácilmente en sistemas web y mejorar la experiencia de usuario. Este componente permite a los desarrolladores y usuarios finales interactuar con funcionalidades de chatbot de manera eficiente y adaptable a distintas necesidades.
 
 ## Características Principales
 - **Interfaz personalizable**: Modifica el aspecto y comportamiento del chatbot según tus preferencias.
@@ -19,8 +19,11 @@
    - `config.json` para las configuraciones base del chatbot.
 
 ## Instrucciones de Implementación
-### Pasos para la Instalación
-1. Navega a la carpeta `component` del repositorio.
+### Construcción de una Build
+1. Clona este repositorio:
+   ```bash
+   git clone git@github.com:MOX-ANALYTICA/wilson.git
+   ```
 2. Ejecuta el siguiente comando para instalar las dependencias:
    ```bash
    npm install
@@ -29,16 +32,25 @@
    ```bash
    npm run build
    ```
-4. Copia los archivos JavaScript generados, que se encuentra en la carpeta `component/dist` a su proyecto web.
 
-## Instrucciones de Uso
 ### Integración en tu Proyecto
-1. Incluye los archivos `chat-bot.js` en tu proyecto.
-2. Asegúrate de que el archivo `config.json` esté ubicado en la ruta correspondiente para cargar las configuraciones iniciales.
-
-### Ejemplo de Integración
-Inserta el siguiente código en tu página HTML:
-
+1. Copia la carpeta generada denominada `dist/widget-component` a su proyecto web.
+2. Para instalar el widget en su sitio web, guiarse del archivo de ejemplo `dist/index.html`, lo importante es incluir los siguientes componentes:  
+    a. etiqueta scripts: 
+    ```html
+    <script defer="defer" src="./chatbot-widget/widget.bundle.js"></script>
+    <script defer="defer" src="./chatbot-widget/bubble.bundle.js"></script>
+    ```
+    b. link a css personalizado:
+    ```html
+    <link rel="stylesheet" href="./chatbot-widget/style.css" />
+    ```
+    c. etiqueta referenciando al widget component:
+    ```html
+    <widget-element></widget-element>
+    ```
+<!--
+2. Inserta el siguiente código en tu página HTML:
 ```html
 <script src="ruta/a/chat-bot.js"></script>
 <chat-bot
@@ -52,9 +64,10 @@ Inserta el siguiente código en tu página HTML:
     collapsible="true">
 </chat-bot>
 ```
+-->
 
 ## Configuraciones Personalizables
-El archivo `config.json` permite definir ciertos parámetros por defecto:
+El archivo `config.json` permite definir parámetros por defecto:
 ```json
 {
     "API_URL": "https://api.ejemplo.com",
@@ -88,8 +101,6 @@ A continuación, se describe el significado de cada atributo que se puede utiliz
 **linkifyTimeOut**: Tiempo en milisegundo para verificar que no se ha recibido mas mensajes del Bot, para poder agregar los hipervínculos a las URLs y E-Mails correspondientes.
 ## Personalización Avanzada
 [Personalización del CSS](https://github.com/morrisopazo/chatbot-go-docs/wiki/Widget-%E2%80%90-Personalizaci%C3%B3n-de-Estilos): Puedes cambiar el diseño del widget editando el archivo `ChatBot.css` según sus necesidades.
-
-**POR REVISAR**: Para una personalización de la lógica, modifica el archivo `ChatBot.js` y añade nuevas funcionalidades o ajustes a la clase principal.
 
 ## Solución de Problemas
 1. **El mensaje de bienvenida desaparece pero el widget se desplaza**: Verifica que las propiedades de estilo en `ChatBot.css` estén configuradas correctamente.
